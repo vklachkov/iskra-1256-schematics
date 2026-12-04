@@ -39,12 +39,26 @@ button:focus-visible { outline: 2px solid currentColor; outline-offset: -4px; }
 }
 
 #schematics {
-  margin: 0;
   padding: 8px;
   display: grid;
   align-content: start;
-  gap: 6px;
+  gap: 14px;
   overflow: auto;
+}
+
+#schematics h2 {
+  margin: 8px 0 12px;
+  padding: 0 2px;
+  color: var(--ink);
+  font-size: 1.05em;
+  font-weight: 700;
+}
+
+#schematics ul {
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 6px;
   list-style: none;
 }
 
@@ -78,6 +92,7 @@ button:focus-visible { outline: 2px solid currentColor; outline-offset: -4px; }
   display: grid;
   place-items: center;
   overflow: hidden;
+  -webkit-user-select: none;
   user-select: none;
   touch-action: none;
 }
@@ -90,6 +105,8 @@ button:focus-visible { outline: 2px solid currentColor; outline-offset: -4px; }
   left: 50%;
   top: 50%;
   translate: -50% -50%;
+  -webkit-user-select: none;
+  user-select: none;
   pointer-events: none;
 }
 

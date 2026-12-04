@@ -1,3 +1,5 @@
+import { files } from './files.js';
+
 const list = document.querySelector('#schematics');
 const viewport = document.querySelector('#viewport');
 const image = document.querySelector('#schematic');
@@ -5,7 +7,6 @@ const status = document.querySelector('#status');
 const zoomIn = document.querySelector('#zoom-in');
 const zoomOut = document.querySelector('#zoom-out');
 const reset = document.querySelector('#reset');
-const directory = new URL('schematic/', location.href);
 const collator = new Intl.Collator('ru', { numeric: true });
 const minScale = 0.25;
 const maxScale = 32;
@@ -73,39 +74,34 @@ function openSchematic(button, url, name) {
   image.src = url;
 }
 
-async function loadSchematics() {
-  try {
-    const response = await fetch(directory, { cache: 'no-cache' });
-    if (!response.ok) throw new Error(response.status);
-    const page = new DOMParser().parseFromString(await response.text(), 'text/html');
-    const files = [...page.querySelectorAll('li > a')]
-      .map(link => {
-        const url = new URL(link.getAttribute('href'), directory);
-        const filename = decodeURIComponent(url.pathname.split('/').pop());
-        return { url, filename };
-      })
-      .filter(({ url, filename }) =>
-        url.origin === directory.origin &&
-        url.pathname.slice(0, url.pathname.lastIndexOf('/') + 1) === directory.pathname &&
-        /\.(jpe?g|png|webp|gif|svg|avif|bmp)$/i.test(filename))
-      .sort((a, b) => collator.compare(a.filename, b.filename));
+function renderSchematics() {
+  for (const [title, paths] of Object.entries(files)) {
+    if (!paths.length) continue;
+    const section = document.createElement('section');
+    const heading = document.createElement('h2');
+    const items = document.createElement('ul');
+    heading.textContent = title;
 
-    for (const { url, filename } of files) {
-      const name = filename.replace(/\.[^.]+$/, '');
+    for (const path of [...paths].sort(collator.compare)) {
+      const parts = path.split('/');
+      const name = parts.at(-1).replace(/\.[^.]+$/, '');
+      const url = parts.map(encodeURIComponent).join('/');
       const item = document.createElement('li');
       const button = document.createElement('button');
       button.type = 'button';
       button.textContent = name;
       button.addEventListener('click', () => openSchematic(button, url, name));
       item.append(button);
-      list.append(item);
+      items.append(item);
     }
 
-    if (files.length) list.querySelector('button').click();
-    else showStatus('В папке schematic нет схем.');
-  } catch {
-    showStatus('Не удалось загрузить список схем.');
+    section.append(heading, items);
+    list.append(section);
   }
+
+  const first = list.querySelector('button');
+  if (first) first.click();
+  else showStatus('В каталоге нет схем.');
 }
 
 image.addEventListener('load', () => {
@@ -135,6 +131,7 @@ viewport.addEventListener('wheel', event => {
 
 viewport.addEventListener('pointerdown', event => {
   if (image.hidden || drag || event.button !== 0) return;
+  event.preventDefault();
   const transform = new DOMMatrixReadOnly(getComputedStyle(image).transform);
   x = transform.e;
   y = transform.f;
@@ -166,4 +163,4 @@ for (const type of ['pointerup', 'pointercancel', 'lostpointercapture']) {
 }
 
 new ResizeObserver(fit).observe(viewport);
-loadSchematics();
+renderSchematics();

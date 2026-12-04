@@ -1,0 +1,2933 @@
+{
+  "id": "s068",
+  "file": "schematic/2.087.224 Э3 Блок питания.jpg",
+  "imageSize": [
+    4961,
+    3507
+  ],
+  "status": "partial",
+  "methods": [
+    "Tesseract rus+eng TSV, OMP_THREAD_LIMIT=1, PSM 11 on the original scan; consulted TSV candidates, discarding linework and OCR hallucinations.",
+    "Opened a rendered overview and nine overlapping native-resolution crops spanning the entire image in the image-reading tool. Visually transcribed handwritten diagram labels, terminal numbers, table cells and captions. Reviewed enlarged contrast-adjusted crops of tiny pins, capacitor descriptions and the switch row, and rotated a vertical table header.",
+    "Mapped crop-local boxes to original top-left pixel coordinates and validated the UTF-8 JSON and bounds."
+  ],
+  "blocks": [
+    {
+      "box": [
+        3716,
+        19,
+        98,
+        27
+      ],
+      "text": "-X2:1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3783,
+        64,
+        96,
+        39
+      ],
+      "text": "Цепь",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3667,
+        71,
+        55,
+        24
+      ],
+      "text": "конт.",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3371,
+        84,
+        84,
+        40
+      ],
+      "text": "-S1.2",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3736,
+        118,
+        207,
+        41
+      ],
+      "text": "+27В: 0,32А",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3688,
+        119,
+        20,
+        29
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3402,
+        124,
+        15,
+        27
+      ],
+      "text": "6",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        3354,
+        128,
+        18,
+        27
+      ],
+      "text": "3",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3683,
+        165,
+        25,
+        38
+      ],
+      "text": "2",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3736,
+        167,
+        206,
+        39
+      ],
+      "text": "+27В: 0,32А",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2588,
+        174,
+        19,
+        24
+      ],
+      "text": "+",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3402,
+        178,
+        20,
+        31
+      ],
+      "text": "4",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2635,
+        181,
+        62,
+        34
+      ],
+      "text": "-C5",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2075,
+        185,
+        60,
+        33
+      ],
+      "text": "-V6",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3739,
+        214,
+        209,
+        42
+      ],
+      "text": "-27В: 0,32А",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3682,
+        218,
+        21,
+        34
+      ],
+      "text": "7",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        3736,
+        260,
+        209,
+        43
+      ],
+      "text": "-27В: 0,32А",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3681,
+        265,
+        20,
+        31
+      ],
+      "text": "8",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        1252,
+        280,
+        64,
+        35
+      ],
+      "text": "-T1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1520,
+        287,
+        62,
+        33
+      ],
+      "text": "-C3",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1920,
+        315,
+        56,
+        33
+      ],
+      "text": "-V5",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2056,
+        315,
+        23,
+        35
+      ],
+      "text": ":7",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2629,
+        322,
+        23,
+        37
+      ],
+      "text": ":5",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2839,
+        322,
+        58,
+        36
+      ],
+      "text": "-R9",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        3215,
+        324,
+        88,
+        36
+      ],
+      "text": "-E2",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3311,
+        335,
+        36,
+        34
+      ],
+      "text": ":9",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1532,
+        361,
+        19,
+        23
+      ],
+      "text": "+",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1350,
+        376,
+        18,
+        23
+      ],
+      "text": "11",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1450,
+        401,
+        47,
+        32
+      ],
+      "text": "-V1",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        2247,
+        427,
+        58,
+        39
+      ],
+      "text": "-R5",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2643,
+        430,
+        64,
+        38
+      ],
+      "text": "-R6",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1371,
+        480,
+        25,
+        22
+      ],
+      "text": "12",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2468,
+        497,
+        61,
+        36
+      ],
+      "text": "-C4",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1457,
+        503,
+        44,
+        35
+      ],
+      "text": "-V2",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1737,
+        507,
+        64,
+        35
+      ],
+      "text": "-R3",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1373,
+        512,
+        25,
+        23
+      ],
+      "text": "13",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1657,
+        534,
+        29,
+        30
+      ],
+      "text": ":1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2632,
+        564,
+        29,
+        20
+      ],
+      "text": ":14",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1246,
+        572,
+        13,
+        23
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1455,
+        590,
+        47,
+        35
+      ],
+      "text": "-V3",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1373,
+        599,
+        27,
+        23
+      ],
+      "text": "14",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2561,
+        603,
+        34,
+        29
+      ],
+      "text": ":16",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1244,
+        606,
+        14,
+        20
+      ],
+      "text": "2",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2645,
+        619,
+        63,
+        30
+      ],
+      "text": "-R7",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1657,
+        626,
+        31,
+        26
+      ],
+      "text": ":11",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1373,
+        631,
+        26,
+        26
+      ],
+      "text": "15",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2445,
+        641,
+        58,
+        39
+      ],
+      "text": "-V9",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1458,
+        682,
+        46,
+        36
+      ],
+      "text": "-V4",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2631,
+        687,
+        29,
+        22
+      ],
+      "text": ":15",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2250,
+        712,
+        60,
+        35
+      ],
+      "text": "-V7",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        1726,
+        721,
+        61,
+        36
+      ],
+      "text": "-F2",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1378,
+        722,
+        28,
+        25
+      ],
+      "text": "16",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2070,
+        729,
+        61,
+        48
+      ],
+      "text": "-R4",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2644,
+        741,
+        66,
+        32
+      ],
+      "text": "-R8",
+      "source": "vision"
+    },
+    {
+      "box": [
+        640,
+        747,
+        74,
+        34
+      ],
+      "text": "-S1.1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1238,
+        768,
+        11,
+        20
+      ],
+      "text": "3",
+      "source": "vision"
+    },
+    {
+      "box": [
+        520,
+        771,
+        48,
+        35
+      ],
+      "text": "-F1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2248,
+        779,
+        62,
+        37
+      ],
+      "text": "-V8",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        623,
+        789,
+        12,
+        23
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        688,
+        789,
+        22,
+        21
+      ],
+      "text": "2",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1238,
+        796,
+        13,
+        22
+      ],
+      "text": "4",
+      "source": "vision"
+    },
+    {
+      "box": [
+        207,
+        804,
+        63,
+        31
+      ],
+      "text": "-X1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1659,
+        817,
+        29,
+        36
+      ],
+      "text": ":2",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1241,
+        822,
+        15,
+        21
+      ],
+      "text": "5",
+      "source": "vision"
+    },
+    {
+      "box": [
+        864,
+        823,
+        55,
+        40
+      ],
+      "text": "-L1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        962,
+        847,
+        16,
+        23
+      ],
+      "text": "2",
+      "source": "vision"
+    },
+    {
+      "box": [
+        812,
+        851,
+        13,
+        22
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        169,
+        860,
+        92,
+        38
+      ],
+      "text": "Цепь",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1378,
+        861,
+        27,
+        24
+      ],
+      "text": "19",
+      "source": "vision"
+    },
+    {
+      "box": [
+        360,
+        870,
+        56,
+        25
+      ],
+      "text": "конт.",
+      "source": "vision"
+    },
+    {
+      "box": [
+        754,
+        876,
+        28,
+        30
+      ],
+      "text": "R1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        970,
+        892,
+        15,
+        25
+      ],
+      "text": "4",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1664,
+        895,
+        31,
+        23
+      ],
+      "text": ":13",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1376,
+        897,
+        34,
+        26
+      ],
+      "text": "20",
+      "source": "vision"
+    },
+    {
+      "box": [
+        812,
+        898,
+        16,
+        24
+      ],
+      "text": "3",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2299,
+        898,
+        75,
+        34
+      ],
+      "text": "-R10",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        1997,
+        909,
+        76,
+        33
+      ],
+      "text": "-V11",
+      "source": "vision"
+    },
+    {
+      "box": [
+        116,
+        914,
+        207,
+        35
+      ],
+      "text": "~220В 50Гц",
+      "source": "vision"
+    },
+    {
+      "box": [
+        383,
+        917,
+        14,
+        25
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1237,
+        919,
+        15,
+        20
+      ],
+      "text": "6",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3741,
+        934,
+        98,
+        35
+      ],
+      "text": "-X2.2",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        1241,
+        948,
+        14,
+        23
+      ],
+      "text": "7",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3324,
+        958,
+        30,
+        42
+      ],
+      "text": "7",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        1780,
+        961,
+        36,
+        33
+      ],
+      "text": "C6",
+      "source": "vision"
+    },
+    {
+      "box": [
+        119,
+        963,
+        205,
+        36
+      ],
+      "text": "~220В 50Гц",
+      "source": "vision"
+    },
+    {
+      "box": [
+        375,
+        964,
+        23,
+        34
+      ],
+      "text": "2",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3741,
+        989,
+        189,
+        37
+      ],
+      "text": "-5В: 0,6А",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3686,
+        991,
+        24,
+        32
+      ],
+      "text": "6",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2547,
+        992,
+        73,
+        35
+      ],
+      "text": "-V14",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1883,
+        995,
+        82,
+        37
+      ],
+      "text": "-V10",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2674,
+        1001,
+        31,
+        22
+      ],
+      "text": ":18",
+      "source": "vision"
+    },
+    {
+      "box": [
+        117,
+        1011,
+        170,
+        35
+      ],
+      "text": "Нейтраль",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1774,
+        1018,
+        21,
+        22
+      ],
+      "text": "+",
+      "source": "vision"
+    },
+    {
+      "box": [
+        379,
+        1020,
+        35,
+        27
+      ],
+      "text": "7",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2208,
+        1020,
+        65,
+        38
+      ],
+      "text": "-C8",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1026,
+        1021,
+        46,
+        36
+      ],
+      "text": "C1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2667,
+        1024,
+        13,
+        22
+      ],
+      "text": "3",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1167,
+        1040,
+        42,
+        36
+      ],
+      "text": "C2",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        1667,
+        1043,
+        34,
+        26
+      ],
+      "text": ":10",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2680,
+        1050,
+        16,
+        25
+      ],
+      "text": "2",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2961,
+        1050,
+        67,
+        38
+      ],
+      "text": "-R14",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2726,
+        1055,
+        31,
+        29
+      ],
+      "text": ":19",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3113,
+        1058,
+        66,
+        35
+      ],
+      "text": "-R15",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2069,
+        1061,
+        61,
+        42
+      ],
+      "text": "-E1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2177,
+        1062,
+        20,
+        16
+      ],
+      "text": "+",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2687,
+        1080,
+        57,
+        33
+      ],
+      "text": "-R11",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1246,
+        1088,
+        14,
+        24
+      ],
+      "text": "8",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3007,
+        1094,
+        55,
+        43
+      ],
+      "text": "C12",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1244,
+        1116,
+        12,
+        25
+      ],
+      "text": "9",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2674,
+        1124,
+        37,
+        28
+      ],
+      "text": ":17",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1796,
+        1137,
+        53,
+        30
+      ],
+      "text": "-C7",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1240,
+        1154,
+        25,
+        20
+      ],
+      "text": "10",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1384,
+        1159,
+        28,
+        25
+      ],
+      "text": "17",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2406,
+        1173,
+        68,
+        35
+      ],
+      "text": "-V12",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        2833,
+        1180,
+        64,
+        33
+      ],
+      "text": "-V15",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3258,
+        1183,
+        22,
+        25
+      ],
+      "text": "3",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3000,
+        1191,
+        71,
+        40
+      ],
+      "text": "-V16",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3248,
+        1199,
+        120,
+        43
+      ],
+      "text": "-C13…C15",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2176,
+        1238,
+        113,
+        41
+      ],
+      "text": "-C9…C11",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1384,
+        1248,
+        24,
+        26
+      ],
+      "text": "18",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3256,
+        1269,
+        20,
+        16
+      ],
+      "text": "+",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1791,
+        1282,
+        56,
+        38
+      ],
+      "text": "-F3",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2179,
+        1295,
+        17,
+        24
+      ],
+      "text": "3",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3245,
+        1325,
+        25,
+        33
+      ],
+      "text": "3",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1676,
+        1338,
+        28,
+        31
+      ],
+      "text": "12",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2188,
+        1394,
+        21,
+        20
+      ],
+      "text": "+",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2685,
+        1410,
+        71,
+        37
+      ],
+      "text": "-R12",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2906,
+        1414,
+        63,
+        33
+      ],
+      "text": "-R13",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3098,
+        1415,
+        71,
+        39
+      ],
+      "text": "-R16",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2178,
+        1449,
+        23,
+        28
+      ],
+      "text": "3",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3749,
+        1466,
+        84,
+        34
+      ],
+      "text": "-X2.3",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        3331,
+        1496,
+        32,
+        31
+      ],
+      "text": ":6",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3740,
+        1515,
+        183,
+        40
+      ],
+      "text": "+5В: 0,6А",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3690,
+        1517,
+        27,
+        39
+      ],
+      "text": "5",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2303,
+        1532,
+        19,
+        27
+      ],
+      "text": ":8",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2460,
+        1532,
+        21,
+        26
+      ],
+      "text": ":3",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3686,
+        1560,
+        30,
+        39
+      ],
+      "text": "4",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3753,
+        1564,
+        144,
+        35
+      ],
+      "text": "Корпус",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2490,
+        1581,
+        63,
+        39
+      ],
+      "text": "-V13",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3407,
+        1829,
+        66,
+        62
+      ],
+      "text": "Зона",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3475,
+        1830,
+        111,
+        76
+      ],
+      "text": "Поз. обозначение",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3705,
+        1833,
+        400,
+        57
+      ],
+      "text": "Наименование",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2335,
+        1837,
+        109,
+        67
+      ],
+      "text": "Поз. обозначение",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2540,
+        1842,
+        332,
+        49
+      ],
+      "text": "Наименование",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3091,
+        1843,
+        48,
+        32
+      ],
+      "text": "Кол.",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3154,
+        1844,
+        213,
+        45
+      ],
+      "text": "Примечание",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2266,
+        1847,
+        36,
+        62
+      ],
+      "text": "Зона",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4257,
+        1854,
+        48,
+        43
+      ],
+      "text": "Кол.",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4320,
+        1858,
+        221,
+        50
+      ],
+      "text": "Примечание",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2347,
+        1915,
+        57,
+        38
+      ],
+      "text": "R9",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2448,
+        1915,
+        365,
+        38
+      ],
+      "text": "МЛТ-0,25-240 Ом ±10%",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3101,
+        1916,
+        24,
+        35
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2347,
+        1957,
+        60,
+        38
+      ],
+      "text": "R10",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2448,
+        1957,
+        343,
+        38
+      ],
+      "text": "МЛТ-1-750 Ом ±10%",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3101,
+        1957,
+        24,
+        35
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3701,
+        1962,
+        310,
+        31
+      ],
+      "text": "Конденсаторы",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3101,
+        1996,
+        24,
+        35
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2347,
+        1997,
+        60,
+        39
+      ],
+      "text": "R11",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2448,
+        1997,
+        421,
+        43
+      ],
+      "text": "СП5-1ВА 1Вт 4,7кОм ±5%",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3478,
+        1997,
+        98,
+        39
+      ],
+      "text": "C1;C2",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3589,
+        1997,
+        620,
+        41
+      ],
+      "text": "БМТ-2-630В 0,022мкФ ±10% ГОСТ 9667-73",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4260,
+        1999,
+        24,
+        35
+      ],
+      "text": "2",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        3101,
+        2037,
+        24,
+        35
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2347,
+        2041,
+        65,
+        39
+      ],
+      "text": "R12",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2448,
+        2041,
+        404,
+        40
+      ],
+      "text": "МЛТ-0,25-1,3кОм ±10%",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4260,
+        2042,
+        24,
+        35
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3478,
+        2043,
+        75,
+        36
+      ],
+      "text": "C3",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3589,
+        2043,
+        620,
+        36
+      ],
+      "text": "М50-7а-160В-500мкФ ГОСТ 5.535-70",
+      "source": "vision",
+      "uncertain": true
+    },
+    {
+      "box": [
+        3101,
+        2079,
+        24,
+        35
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2347,
+        2082,
+        65,
+        39
+      ],
+      "text": "R13",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2448,
+        2082,
+        405,
+        39
+      ],
+      "text": "МЛТ-0,25-510 Ом ±10%",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3478,
+        2084,
+        67,
+        36
+      ],
+      "text": "C4",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3589,
+        2084,
+        640,
+        36
+      ],
+      "text": "МБМ-160В-0,05мкФ ±10% ГОСТ 5.177-75",
+      "source": "vision",
+      "uncertain": true
+    },
+    {
+      "box": [
+        4260,
+        2085,
+        24,
+        35
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3101,
+        2119,
+        24,
+        35
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3478,
+        2122,
+        65,
+        37
+      ],
+      "text": "C5",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3589,
+        2122,
+        637,
+        37
+      ],
+      "text": "К50-7а +160В-500мкФ ГОСТ 5.535-70",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2347,
+        2123,
+        65,
+        39
+      ],
+      "text": "R14",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2448,
+        2123,
+        390,
+        39
+      ],
+      "text": "МЛТ-0,25-1,6кОм ±10%",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4260,
+        2124,
+        24,
+        35
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3101,
+        2158,
+        24,
+        35
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3478,
+        2164,
+        56,
+        34
+      ],
+      "text": "C6",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3589,
+        2164,
+        357,
+        34
+      ],
+      "text": "К50-6-I-25В-200мкФ",
+      "source": "vision",
+      "uncertain": true
+    },
+    {
+      "box": [
+        2347,
+        2166,
+        70,
+        39
+      ],
+      "text": "R15",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        2448,
+        2166,
+        394,
+        42
+      ],
+      "text": "МЛТ-0,25-430 Ом ±10%",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4260,
+        2167,
+        24,
+        35
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3101,
+        2202,
+        24,
+        35
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2347,
+        2205,
+        73,
+        39
+      ],
+      "text": "R16",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2448,
+        2205,
+        392,
+        43
+      ],
+      "text": "МЛТ-0,25-560 Ом ±10%",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3478,
+        2206,
+        62,
+        38
+      ],
+      "text": "C7",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3589,
+        2206,
+        640,
+        38
+      ],
+      "text": "МБМ-160В-0,1мкФ ±10% ГОСТ 5.177-75",
+      "source": "vision",
+      "uncertain": true
+    },
+    {
+      "box": [
+        4260,
+        2207,
+        24,
+        35
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3478,
+        2247,
+        73,
+        39
+      ],
+      "text": "C8",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3589,
+        2247,
+        371,
+        39
+      ],
+      "text": "К50-6-II-25В-200мкФ",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4260,
+        2247,
+        24,
+        35
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3101,
+        2282,
+        24,
+        35
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3478,
+        2287,
+        103,
+        39
+      ],
+      "text": "C9…C11",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3589,
+        2287,
+        371,
+        39
+      ],
+      "text": "К50-6-I-15В-500мкФ",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4260,
+        2287,
+        24,
+        35
+      ],
+      "text": "3",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4313,
+        2287,
+        221,
+        40
+      ],
+      "text": "Соединить параллельно",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2347,
+        2289,
+        53,
+        39
+      ],
+      "text": "S1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2448,
+        2289,
+        521,
+        41
+      ],
+      "text": "Переключатель сети ПКн41 I",
+      "source": "vision",
+      "uncertain": true
+    },
+    {
+      "box": [
+        3478,
+        2328,
+        77,
+        39
+      ],
+      "text": "C12",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3589,
+        2328,
+        633,
+        39
+      ],
+      "text": "МБМ-160В-0,05мкФ ±10% ГОСТ 5.177-75",
+      "source": "vision",
+      "uncertain": true
+    },
+    {
+      "box": [
+        4260,
+        2328,
+        24,
+        35
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4260,
+        2370,
+        24,
+        35
+      ],
+      "text": "3",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4313,
+        2370,
+        211,
+        39
+      ],
+      "text": "Соединить параллельно",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3478,
+        2371,
+        108,
+        39
+      ],
+      "text": "C13…C15",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3589,
+        2371,
+        377,
+        39
+      ],
+      "text": "К50-6-I-15В-500мкФ",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3483,
+        2411,
+        72,
+        39
+      ],
+      "text": "E1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3589,
+        2411,
+        590,
+        39
+      ],
+      "text": "Кремниевый выпрямитель КЦ405В",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4251,
+        2412,
+        24,
+        35
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2338,
+        2456,
+        52,
+        39
+      ],
+      "text": "T1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2443,
+        2456,
+        651,
+        43
+      ],
+      "text": "Трансформатор ТПП-270-127/220-50",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3113,
+        2456,
+        24,
+        35
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4251,
+        2494,
+        24,
+        35
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3483,
+        2495,
+        58,
+        38
+      ],
+      "text": "F1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3589,
+        2495,
+        408,
+        38
+      ],
+      "text": "Предохранитель ВП1-1-0,5А",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4251,
+        2535,
+        24,
+        35
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3483,
+        2537,
+        68,
+        37
+      ],
+      "text": "F2",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        3589,
+        2537,
+        402,
+        37
+      ],
+      "text": "Предохранитель ВП1-1-2А",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3483,
+        2573,
+        68,
+        39
+      ],
+      "text": "F3",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3589,
+        2573,
+        395,
+        42
+      ],
+      "text": "Предохранитель ВП1-1-1А",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4251,
+        2578,
+        24,
+        35
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2338,
+        2584,
+        80,
+        39
+      ],
+      "text": "V1…V4",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2443,
+        2584,
+        604,
+        40
+      ],
+      "text": "Диод полупроводниковый КД202В",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4251,
+        2620,
+        24,
+        35
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3113,
+        2622,
+        24,
+        35
+      ],
+      "text": "4",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3483,
+        2622,
+        70,
+        39
+      ],
+      "text": "L1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3589,
+        2622,
+        457,
+        42
+      ],
+      "text": "Дроссель 5.764.102",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        2338,
+        2665,
+        60,
+        38
+      ],
+      "text": "V5",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2443,
+        2665,
+        371,
+        38
+      ],
+      "text": "Транзистор ГТ403Г",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3113,
+        2666,
+        24,
+        35
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3589,
+        2702,
+        586,
+        41
+      ],
+      "text": "Резисторы МЛТ ГОСТ 7113-77Е",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3113,
+        2708,
+        24,
+        35
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2338,
+        2710,
+        55,
+        39
+      ],
+      "text": "V6",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2443,
+        2710,
+        319,
+        40
+      ],
+      "text": "Транзистор П217А",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3589,
+        2744,
+        358,
+        39
+      ],
+      "text": "Резисторы СП5-1ВА",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2338,
+        2752,
+        82,
+        39
+      ],
+      "text": "V7,V8",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2443,
+        2752,
+        586,
+        77
+      ],
+      "text": "Стабилитрон полупроводниковый Д814Б",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3113,
+        2753,
+        24,
+        35
+      ],
+      "text": "2",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4251,
+        2822,
+        24,
+        35
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3483,
+        2825,
+        52,
+        39
+      ],
+      "text": "R1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3589,
+        2825,
+        424,
+        41
+      ],
+      "text": "МЛТ-0,5-270кОм ±10%",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3113,
+        2832,
+        24,
+        35
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2338,
+        2833,
+        61,
+        39
+      ],
+      "text": "V9",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        2443,
+        2833,
+        602,
+        44
+      ],
+      "text": "Транзистор МП25А ГОСТ 14830-75",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3483,
+        2867,
+        108,
+        39
+      ],
+      "text": "R3,R4",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3589,
+        2867,
+        423,
+        42
+      ],
+      "text": "МЛТ-0,5-5,1кОм ±10%",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4251,
+        2868,
+        24,
+        35
+      ],
+      "text": "2",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3113,
+        2875,
+        24,
+        35
+      ],
+      "text": "2",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2338,
+        2878,
+        96,
+        36
+      ],
+      "text": "V10,V11",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2443,
+        2878,
+        554,
+        36
+      ],
+      "text": "Диод полупроводниковый КД105Б",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4251,
+        2911,
+        24,
+        35
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3483,
+        2914,
+        74,
+        35
+      ],
+      "text": "R5",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3589,
+        2914,
+        404,
+        35
+      ],
+      "text": "МЛТ-0,25-1,3кОм ±10%",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4251,
+        2954,
+        24,
+        35
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3483,
+        2956,
+        79,
+        35
+      ],
+      "text": "R6",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3589,
+        2956,
+        380,
+        35
+      ],
+      "text": "МЛТ-0,25-820 Ом ±10%",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3113,
+        2959,
+        24,
+        35
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2338,
+        2961,
+        60,
+        39
+      ],
+      "text": "V12",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        2443,
+        2961,
+        397,
+        39
+      ],
+      "text": "Транзистор ГТ403Г",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4251,
+        2995,
+        24,
+        35
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3483,
+        2997,
+        76,
+        35
+      ],
+      "text": "R7",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3589,
+        2997,
+        388,
+        35
+      ],
+      "text": "СП5-1ВА 1Вт 1кОм ±5%",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3113,
+        3003,
+        24,
+        35
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2338,
+        3005,
+        65,
+        37
+      ],
+      "text": "V13",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2443,
+        3005,
+        350,
+        37
+      ],
+      "text": "Транзистор П217А",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4251,
+        3035,
+        24,
+        35
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3483,
+        3037,
+        69,
+        35
+      ],
+      "text": "R8",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3589,
+        3037,
+        370,
+        35
+      ],
+      "text": "МЛТ-0,25-2кОм ±10%",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2338,
+        3046,
+        76,
+        39
+      ],
+      "text": "V14",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2443,
+        3046,
+        605,
+        79
+      ],
+      "text": "Стабилитрон полупроводниковый Д818Г",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3113,
+        3087,
+        24,
+        35
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3113,
+        3129,
+        24,
+        35
+      ],
+      "text": "2",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2338,
+        3131,
+        97,
+        38
+      ],
+      "text": "V15,V16",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2443,
+        3131,
+        590,
+        38
+      ],
+      "text": "Транзистор МП25А ГОСТ 14830-75",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3965,
+        3164,
+        308,
+        43
+      ],
+      "text": "2.087.224 Э3",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        2338,
+        3216,
+        60,
+        35
+      ],
+      "text": "X1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2443,
+        3216,
+        623,
+        35
+      ],
+      "text": "Вилка ВШ20.0-10/250 ГОСТ 11292-65",
+      "source": "vision",
+      "uncertain": true
+    },
+    {
+      "box": [
+        3113,
+        3216,
+        24,
+        35
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2338,
+        3258,
+        62,
+        36
+      ],
+      "text": "X2",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2443,
+        3258,
+        358,
+        36
+      ],
+      "text": "Розетка РГ1Н-1-3",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3113,
+        3258,
+        24,
+        35
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3839,
+        3270,
+        307,
+        45
+      ],
+      "text": "Блок питания",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3813,
+        3309,
+        429,
+        83
+      ],
+      "text": "Схема электрическая принципиальная",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2327,
+        3327,
+        741,
+        47
+      ],
+      "text": "Контакты с :1 по :19 — выводы платы E2",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3932,
+        3392,
+        271,
+        46
+      ],
+      "text": "(Блок печати)",
+      "source": "ocr+vision"
+    }
+  ],
+  "unreadable": [
+    {
+      "box": [
+        2825,
+        2289,
+        151,
+        40
+      ],
+      "reason": "The exact switch model suffix is hard to distinguish in the handwriting; the visible reading is marked uncertain."
+    },
+    {
+      "box": [
+        3588,
+        2041,
+        108,
+        37
+      ],
+      "reason": "First characters of the C3 capacitor type are ambiguous."
+    },
+    {
+      "box": [
+        3975,
+        2081,
+        255,
+        35
+      ],
+      "reason": "Small handwritten standard number is not fully reliable; similarly written references occur in C7 and C12."
+    }
+  ],
+  "notes": "The whole sheet was visually inspected. A few handwritten type and standards characters and the smallest diagram annotations are not fully verified; uncertain visual readings are marked. Boxes were located manually, and typography and spacing are normalized where needed."
+}

@@ -1,0 +1,4420 @@
+{
+  "id": "s082",
+  "file": "schematic/3.061.192 Э2 БИП 015-93.jpg",
+  "imageSize": [
+    4961,
+    3507
+  ],
+  "status": "partial",
+  "methods": [
+    "Tesseract rus+eng TSV, sparse text (PSM 11), OMP_THREAD_LIMIT=1",
+    "Visual comparison and manual transcription using a rendered overview and overlapping native-resolution tiles; box coordinates mapped to original pixels",
+    "Enlarged title detail and rotated/enlarged the small mark in the lower-left logic block for visual inspection."
+  ],
+  "blocks": [
+    {
+      "box": [
+        1602,
+        398,
+        39,
+        26
+      ],
+      "text": "DC",
+      "source": "vision"
+    },
+    {
+      "box": [
+        885,
+        411,
+        42,
+        30
+      ],
+      "text": "DC",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2190,
+        413,
+        37,
+        29
+      ],
+      "text": "DC",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4160,
+        468,
+        38,
+        31
+      ],
+      "text": "МС",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4241,
+        496,
+        35,
+        30
+      ],
+      "text": "19",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3973,
+        536,
+        20,
+        29
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2036,
+        537,
+        16,
+        30
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2460,
+        540,
+        33,
+        32
+      ],
+      "text": "72",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3913,
+        541,
+        34,
+        29
+      ],
+      "text": "80",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2348,
+        542,
+        24,
+        30
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1755,
+        543,
+        20,
+        28
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1875,
+        543,
+        37,
+        31
+      ],
+      "text": "56",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        1159,
+        545,
+        20,
+        27
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1276,
+        545,
+        36,
+        30
+      ],
+      "text": "40",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        1439,
+        545,
+        15,
+        28
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        732,
+        546,
+        20,
+        26
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1039,
+        546,
+        19,
+        28
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2162,
+        546,
+        15,
+        29
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1975,
+        547,
+        16,
+        31
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1564,
+        548,
+        16,
+        26
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1660,
+        549,
+        19,
+        30
+      ],
+      "text": "0",
+      "source": "vision"
+    },
+    {
+      "box": [
+        850,
+        550,
+        18,
+        31
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        950,
+        550,
+        17,
+        31
+      ],
+      "text": "0",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1380,
+        551,
+        18,
+        30
+      ],
+      "text": "4",
+      "source": "vision"
+    },
+    {
+      "box": [
+        666,
+        556,
+        17,
+        27
+      ],
+      "text": "8",
+      "source": "vision"
+    },
+    {
+      "box": [
+        222,
+        613,
+        26,
+        32
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        0,
+        619,
+        191,
+        32
+      ],
+      "text": "…ресной маг.",
+      "source": "vision",
+      "uncertain": true
+    },
+    {
+      "box": [
+        4233,
+        629,
+        35,
+        30
+      ],
+      "text": "20",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3976,
+        655,
+        20,
+        29
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2342,
+        656,
+        24,
+        30
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        223,
+        661,
+        26,
+        32
+      ],
+      "text": "2",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1757,
+        661,
+        20,
+        28
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1860,
+        662,
+        37,
+        31
+      ],
+      "text": "57",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3914,
+        663,
+        34,
+        29
+      ],
+      "text": "81",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3,
+        664,
+        120,
+        26
+      ],
+      "text": "то же",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2453,
+        665,
+        33,
+        32
+      ],
+      "text": "73",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        1163,
+        666,
+        20,
+        27
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1271,
+        667,
+        36,
+        30
+      ],
+      "text": "41",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1042,
+        669,
+        19,
+        28
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1663,
+        670,
+        19,
+        30
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        950,
+        686,
+        17,
+        31
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        224,
+        707,
+        26,
+        32
+      ],
+      "text": "3",
+      "source": "vision"
+    },
+    {
+      "box": [
+        56,
+        715,
+        17,
+        20
+      ],
+      "text": "〃",
+      "source": "vision"
+    },
+    {
+      "box": [
+        226,
+        752,
+        26,
+        32
+      ],
+      "text": "4",
+      "source": "vision"
+    },
+    {
+      "box": [
+        56,
+        762,
+        17,
+        20
+      ],
+      "text": "〃",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4234,
+        768,
+        35,
+        30
+      ],
+      "text": "21",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3978,
+        774,
+        20,
+        29
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2345,
+        781,
+        24,
+        30
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3916,
+        782,
+        34,
+        29
+      ],
+      "text": "82",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1865,
+        783,
+        37,
+        31
+      ],
+      "text": "58",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        2450,
+        783,
+        33,
+        32
+      ],
+      "text": "74",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1759,
+        784,
+        20,
+        28
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1667,
+        785,
+        19,
+        30
+      ],
+      "text": "2",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1166,
+        787,
+        20,
+        27
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1045,
+        790,
+        19,
+        28
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1276,
+        790,
+        36,
+        30
+      ],
+      "text": "42",
+      "source": "vision"
+    },
+    {
+      "box": [
+        226,
+        799,
+        26,
+        32
+      ],
+      "text": "5",
+      "source": "vision"
+    },
+    {
+      "box": [
+        66,
+        803,
+        17,
+        20
+      ],
+      "text": "〃",
+      "source": "vision"
+    },
+    {
+      "box": [
+        950,
+        807,
+        17,
+        31
+      ],
+      "text": "2",
+      "source": "vision"
+    },
+    {
+      "box": [
+        66,
+        848,
+        17,
+        20
+      ],
+      "text": "〃",
+      "source": "vision"
+    },
+    {
+      "box": [
+        223,
+        850,
+        36,
+        29
+      ],
+      "text": "6",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4234,
+        883,
+        37,
+        29
+      ],
+      "text": "22",
+      "source": "vision"
+    },
+    {
+      "box": [
+        228,
+        888,
+        36,
+        29
+      ],
+      "text": "7",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4340,
+        888,
+        44,
+        34
+      ],
+      "text": "19",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4410,
+        888,
+        42,
+        35
+      ],
+      "text": "1р",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4458,
+        889,
+        182,
+        28
+      ],
+      "text": "инф.маг.пам.",
+      "source": "vision"
+    },
+    {
+      "box": [
+        66,
+        896,
+        17,
+        20
+      ],
+      "text": "〃",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3978,
+        896,
+        20,
+        28
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2038,
+        899,
+        25,
+        31
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2349,
+        903,
+        20,
+        29
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2453,
+        903,
+        37,
+        29
+      ],
+      "text": "75",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3918,
+        903,
+        37,
+        29
+      ],
+      "text": "83",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1865,
+        905,
+        37,
+        29
+      ],
+      "text": "59",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        1983,
+        905,
+        25,
+        31
+      ],
+      "text": "2",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1761,
+        906,
+        18,
+        26
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1168,
+        910,
+        18,
+        26
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2164,
+        910,
+        25,
+        31
+      ],
+      "text": "2",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1046,
+        912,
+        17,
+        26
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1667,
+        913,
+        26,
+        29
+      ],
+      "text": "3",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1276,
+        914,
+        37,
+        29
+      ],
+      "text": "43",
+      "source": "vision"
+    },
+    {
+      "box": [
+        951,
+        927,
+        26,
+        29
+      ],
+      "text": "3",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4340,
+        931,
+        44,
+        34
+      ],
+      "text": "20",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4397,
+        931,
+        42,
+        35
+      ],
+      "text": "2р",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4455,
+        931,
+        119,
+        27
+      ],
+      "text": "то же",
+      "source": "vision"
+    },
+    {
+      "box": [
+        231,
+        933,
+        36,
+        29
+      ],
+      "text": "8",
+      "source": "vision"
+    },
+    {
+      "box": [
+        66,
+        938,
+        17,
+        20
+      ],
+      "text": "〃",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3733,
+        952,
+        40,
+        27
+      ],
+      "text": "71",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3666,
+        957,
+        40,
+        27
+      ],
+      "text": "70",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3604,
+        958,
+        40,
+        27
+      ],
+      "text": "69",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3543,
+        959,
+        40,
+        27
+      ],
+      "text": "68",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3485,
+        960,
+        40,
+        27
+      ],
+      "text": "67",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3422,
+        961,
+        40,
+        27
+      ],
+      "text": "66",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3362,
+        962,
+        40,
+        27
+      ],
+      "text": "65",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3300,
+        963,
+        40,
+        27
+      ],
+      "text": "64",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3177,
+        965,
+        40,
+        27
+      ],
+      "text": "62",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3240,
+        965,
+        40,
+        27
+      ],
+      "text": "63",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2993,
+        968,
+        40,
+        27
+      ],
+      "text": "59",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3051,
+        968,
+        40,
+        27
+      ],
+      "text": "60",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3116,
+        968,
+        40,
+        27
+      ],
+      "text": "61",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2933,
+        969,
+        40,
+        27
+      ],
+      "text": "58",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2873,
+        971,
+        40,
+        27
+      ],
+      "text": "57",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2806,
+        972,
+        39,
+        27
+      ],
+      "text": "56",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4341,
+        977,
+        44,
+        34
+      ],
+      "text": "21",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4399,
+        977,
+        42,
+        35
+      ],
+      "text": "3р",
+      "source": "vision"
+    },
+    {
+      "box": [
+        230,
+        978,
+        36,
+        29
+      ],
+      "text": "9",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4501,
+        979,
+        15,
+        19
+      ],
+      "text": "〃",
+      "source": "vision"
+    },
+    {
+      "box": [
+        68,
+        986,
+        22,
+        18
+      ],
+      "text": "〃",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4238,
+        1003,
+        37,
+        29
+      ],
+      "text": "23",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3979,
+        1017,
+        20,
+        28
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        219,
+        1020,
+        36,
+        29
+      ],
+      "text": "10",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        1448,
+        1020,
+        25,
+        31
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4342,
+        1023,
+        44,
+        34
+      ],
+      "text": "22",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4401,
+        1023,
+        42,
+        35
+      ],
+      "text": "4р",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2453,
+        1024,
+        37,
+        29
+      ],
+      "text": "76",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        3919,
+        1024,
+        37,
+        29
+      ],
+      "text": "84",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2352,
+        1025,
+        20,
+        29
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4500,
+        1025,
+        15,
+        19
+      ],
+      "text": "〃",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1762,
+        1027,
+        18,
+        26
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1869,
+        1027,
+        37,
+        29
+      ],
+      "text": "60",
+      "source": "vision"
+    },
+    {
+      "box": [
+        68,
+        1028,
+        22,
+        18
+      ],
+      "text": "〃",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1394,
+        1028,
+        25,
+        31
+      ],
+      "text": "5",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1170,
+        1030,
+        18,
+        26
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1670,
+        1033,
+        26,
+        29
+      ],
+      "text": "4",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1278,
+        1035,
+        37,
+        29
+      ],
+      "text": "44",
+      "source": "vision"
+    },
+    {
+      "box": [
+        860,
+        1038,
+        19,
+        31
+      ],
+      "text": "2",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1048,
+        1038,
+        17,
+        26
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        740,
+        1040,
+        16,
+        25
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1576,
+        1040,
+        25,
+        31
+      ],
+      "text": "2",
+      "source": "vision"
+    },
+    {
+      "box": [
+        676,
+        1042,
+        18,
+        28
+      ],
+      "text": "9",
+      "source": "vision"
+    },
+    {
+      "box": [
+        953,
+        1042,
+        26,
+        29
+      ],
+      "text": "4",
+      "source": "vision"
+    },
+    {
+      "box": [
+        218,
+        1062,
+        36,
+        29
+      ],
+      "text": "11",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4344,
+        1064,
+        44,
+        34
+      ],
+      "text": "23",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4403,
+        1064,
+        42,
+        35
+      ],
+      "text": "5р",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4493,
+        1066,
+        15,
+        19
+      ],
+      "text": "〃",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3713,
+        1072,
+        38,
+        30
+      ],
+      "text": "16",
+      "source": "vision"
+    },
+    {
+      "box": [
+        68,
+        1073,
+        22,
+        18
+      ],
+      "text": "〃",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3657,
+        1073,
+        38,
+        30
+      ],
+      "text": "15",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3479,
+        1075,
+        38,
+        30
+      ],
+      "text": "12",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3598,
+        1075,
+        38,
+        30
+      ],
+      "text": "14",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3355,
+        1076,
+        38,
+        30
+      ],
+      "text": "10",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3418,
+        1076,
+        38,
+        30
+      ],
+      "text": "11",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3537,
+        1076,
+        38,
+        30
+      ],
+      "text": "13",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3235,
+        1077,
+        38,
+        30
+      ],
+      "text": "8",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        3296,
+        1078,
+        38,
+        30
+      ],
+      "text": "9",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3107,
+        1080,
+        38,
+        30
+      ],
+      "text": "6",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3176,
+        1080,
+        38,
+        30
+      ],
+      "text": "7",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2990,
+        1083,
+        38,
+        30
+      ],
+      "text": "4",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3047,
+        1083,
+        38,
+        30
+      ],
+      "text": "5",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2864,
+        1084,
+        38,
+        30
+      ],
+      "text": "2",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2924,
+        1084,
+        38,
+        30
+      ],
+      "text": "3",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2798,
+        1089,
+        20,
+        28
+      ],
+      "text": "1",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        3817,
+        1100,
+        37,
+        29
+      ],
+      "text": "80",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3747,
+        1103,
+        37,
+        29
+      ],
+      "text": "41",
+      "source": "vision"
+    },
+    {
+      "box": [
+        223,
+        1108,
+        36,
+        29
+      ],
+      "text": "12",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4345,
+        1110,
+        44,
+        34
+      ],
+      "text": "24",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4403,
+        1110,
+        42,
+        35
+      ],
+      "text": "6р",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4492,
+        1112,
+        15,
+        19
+      ],
+      "text": "〃",
+      "source": "vision"
+    },
+    {
+      "box": [
+        68,
+        1119,
+        22,
+        18
+      ],
+      "text": "〃",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4240,
+        1133,
+        37,
+        29
+      ],
+      "text": "24",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        3982,
+        1134,
+        20,
+        28
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2635,
+        1143,
+        37,
+        29
+      ],
+      "text": "72",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        2354,
+        1144,
+        20,
+        29
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2762,
+        1146,
+        37,
+        29
+      ],
+      "text": "17",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3920,
+        1146,
+        37,
+        29
+      ],
+      "text": "85",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2463,
+        1148,
+        37,
+        29
+      ],
+      "text": "77",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1764,
+        1149,
+        18,
+        26
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1869,
+        1150,
+        37,
+        29
+      ],
+      "text": "61",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1172,
+        1151,
+        18,
+        26
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1674,
+        1152,
+        26,
+        29
+      ],
+      "text": "5",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1282,
+        1155,
+        37,
+        29
+      ],
+      "text": "45",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4347,
+        1155,
+        44,
+        34
+      ],
+      "text": "25",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4404,
+        1155,
+        42,
+        35
+      ],
+      "text": "7р",
+      "source": "vision"
+    },
+    {
+      "box": [
+        222,
+        1156,
+        36,
+        29
+      ],
+      "text": "13",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1053,
+        1157,
+        17,
+        26
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4491,
+        1157,
+        15,
+        19
+      ],
+      "text": "〃",
+      "source": "vision"
+    },
+    {
+      "box": [
+        956,
+        1159,
+        26,
+        29
+      ],
+      "text": "5",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3819,
+        1165,
+        37,
+        29
+      ],
+      "text": "81",
+      "source": "vision"
+    },
+    {
+      "box": [
+        68,
+        1167,
+        22,
+        18
+      ],
+      "text": "〃",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3748,
+        1169,
+        37,
+        29
+      ],
+      "text": "42",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4348,
+        1199,
+        44,
+        34
+      ],
+      "text": "26",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4407,
+        1199,
+        42,
+        35
+      ],
+      "text": "8р",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4494,
+        1201,
+        15,
+        19
+      ],
+      "text": "〃",
+      "source": "vision"
+    },
+    {
+      "box": [
+        227,
+        1205,
+        36,
+        29
+      ],
+      "text": "14",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        68,
+        1218,
+        22,
+        18
+      ],
+      "text": "〃",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3819,
+        1224,
+        37,
+        29
+      ],
+      "text": "82",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3750,
+        1227,
+        37,
+        29
+      ],
+      "text": "43",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4349,
+        1242,
+        44,
+        34
+      ],
+      "text": "27",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4409,
+        1242,
+        42,
+        35
+      ],
+      "text": "9р",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4491,
+        1244,
+        15,
+        19
+      ],
+      "text": "〃",
+      "source": "vision"
+    },
+    {
+      "box": [
+        227,
+        1250,
+        36,
+        29
+      ],
+      "text": "15",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        4243,
+        1251,
+        37,
+        29
+      ],
+      "text": "25",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3986,
+        1257,
+        20,
+        28
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        68,
+        1259,
+        22,
+        18
+      ],
+      "text": "〃",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2358,
+        1260,
+        20,
+        29
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3922,
+        1262,
+        37,
+        29
+      ],
+      "text": "86",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2762,
+        1264,
+        37,
+        29
+      ],
+      "text": "18",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2048,
+        1265,
+        25,
+        31
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2636,
+        1267,
+        37,
+        29
+      ],
+      "text": "73",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        1990,
+        1268,
+        25,
+        31
+      ],
+      "text": "3",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2466,
+        1268,
+        37,
+        29
+      ],
+      "text": "78",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1176,
+        1269,
+        18,
+        26
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2173,
+        1270,
+        25,
+        31
+      ],
+      "text": "3",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1767,
+        1271,
+        18,
+        26
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1873,
+        1271,
+        37,
+        29
+      ],
+      "text": "62",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1055,
+        1273,
+        17,
+        26
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1677,
+        1273,
+        26,
+        29
+      ],
+      "text": "6",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1284,
+        1280,
+        37,
+        29
+      ],
+      "text": "46",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3821,
+        1283,
+        37,
+        29
+      ],
+      "text": "83",
+      "source": "vision"
+    },
+    {
+      "box": [
+        960,
+        1285,
+        26,
+        29
+      ],
+      "text": "6",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3746,
+        1286,
+        37,
+        29
+      ],
+      "text": "44",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4352,
+        1288,
+        44,
+        34
+      ],
+      "text": "28",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4413,
+        1288,
+        56,
+        35
+      ],
+      "text": "10р",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4497,
+        1290,
+        15,
+        19
+      ],
+      "text": "〃",
+      "source": "vision"
+    },
+    {
+      "box": [
+        227,
+        1293,
+        36,
+        29
+      ],
+      "text": "16",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        68,
+        1304,
+        22,
+        18
+      ],
+      "text": "〃",
+      "source": "vision"
+    },
+    {
+      "box": [
+        0,
+        1336,
+        254,
+        40
+      ],
+      "text": "…а вызов памяти",
+      "source": "vision",
+      "uncertain": true
+    },
+    {
+      "box": [
+        4351,
+        1340,
+        44,
+        34
+      ],
+      "text": "29",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4424,
+        1340,
+        56,
+        35
+      ],
+      "text": "11р",
+      "source": "vision"
+    },
+    {
+      "box": [
+        254,
+        1341,
+        36,
+        29
+      ],
+      "text": "17",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4501,
+        1342,
+        15,
+        19
+      ],
+      "text": "〃",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3744,
+        1346,
+        37,
+        29
+      ],
+      "text": "45",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3824,
+        1346,
+        37,
+        29
+      ],
+      "text": "84",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4244,
+        1361,
+        37,
+        29
+      ],
+      "text": "26",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        3986,
+        1377,
+        20,
+        28
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4353,
+        1382,
+        44,
+        34
+      ],
+      "text": "30",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4433,
+        1382,
+        56,
+        35
+      ],
+      "text": "12р",
+      "source": "vision"
+    },
+    {
+      "box": [
+        254,
+        1384,
+        36,
+        29
+      ],
+      "text": "18",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3923,
+        1384,
+        37,
+        29
+      ],
+      "text": "87",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4505,
+        1384,
+        15,
+        19
+      ],
+      "text": "〃",
+      "source": "vision"
+    },
+    {
+      "box": [
+        0,
+        1385,
+        253,
+        35
+      ],
+      "text": "…команды памяти",
+      "source": "vision",
+      "uncertain": true
+    },
+    {
+      "box": [
+        2361,
+        1386,
+        20,
+        29
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2763,
+        1386,
+        37,
+        29
+      ],
+      "text": "19",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1770,
+        1388,
+        18,
+        26
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2639,
+        1388,
+        37,
+        29
+      ],
+      "text": "74",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2466,
+        1389,
+        37,
+        29
+      ],
+      "text": "79",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1875,
+        1390,
+        37,
+        29
+      ],
+      "text": "63",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1179,
+        1397,
+        18,
+        26
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1679,
+        1397,
+        26,
+        29
+      ],
+      "text": "7",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1059,
+        1398,
+        17,
+        26
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1288,
+        1398,
+        37,
+        29
+      ],
+      "text": "47",
+      "source": "vision"
+    },
+    {
+      "box": [
+        965,
+        1402,
+        26,
+        29
+      ],
+      "text": "7",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3824,
+        1406,
+        37,
+        29
+      ],
+      "text": "85",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3752,
+        1407,
+        37,
+        29
+      ],
+      "text": "46",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4355,
+        1430,
+        44,
+        34
+      ],
+      "text": "31",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4439,
+        1430,
+        56,
+        35
+      ],
+      "text": "13р",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4521,
+        1432,
+        15,
+        19
+      ],
+      "text": "〃",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3824,
+        1466,
+        37,
+        29
+      ],
+      "text": "86",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3748,
+        1467,
+        37,
+        29
+      ],
+      "text": "47",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4357,
+        1478,
+        44,
+        34
+      ],
+      "text": "32",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4446,
+        1478,
+        56,
+        35
+      ],
+      "text": "14р",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4247,
+        1487,
+        37,
+        29
+      ],
+      "text": "27",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        2179,
+        1490,
+        25,
+        31
+      ],
+      "text": "C",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3989,
+        1496,
+        20,
+        28
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3925,
+        1501,
+        37,
+        29
+      ],
+      "text": "88",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2641,
+        1508,
+        37,
+        29
+      ],
+      "text": "75",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        1773,
+        1510,
+        18,
+        26
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2764,
+        1510,
+        37,
+        29
+      ],
+      "text": "20",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        1460,
+        1513,
+        25,
+        31
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1878,
+        1513,
+        37,
+        29
+      ],
+      "text": "64",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1182,
+        1515,
+        18,
+        26
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1681,
+        1518,
+        26,
+        29
+      ],
+      "text": "8",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1061,
+        1519,
+        17,
+        26
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        967,
+        1522,
+        26,
+        29
+      ],
+      "text": "8",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1406,
+        1522,
+        25,
+        31
+      ],
+      "text": "6",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1293,
+        1523,
+        37,
+        29
+      ],
+      "text": "48",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3078,
+        1523,
+        294,
+        37
+      ],
+      "text": "Накопитель",
+      "source": "vision"
+    },
+    {
+      "box": [
+        757,
+        1524,
+        21,
+        27
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1584,
+        1524,
+        25,
+        31
+      ],
+      "text": "3",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4359,
+        1524,
+        44,
+        34
+      ],
+      "text": "33",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        4444,
+        1524,
+        56,
+        35
+      ],
+      "text": "15р",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3828,
+        1526,
+        37,
+        29
+      ],
+      "text": "87",
+      "source": "vision"
+    },
+    {
+      "box": [
+        870,
+        1528,
+        16,
+        28
+      ],
+      "text": "3",
+      "source": "vision"
+    },
+    {
+      "box": [
+        688,
+        1529,
+        26,
+        28
+      ],
+      "text": "10",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3754,
+        1532,
+        37,
+        29
+      ],
+      "text": "48",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4360,
+        1571,
+        44,
+        34
+      ],
+      "text": "34",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4438,
+        1571,
+        56,
+        35
+      ],
+      "text": "16р",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3154,
+        1583,
+        160,
+        38
+      ],
+      "text": "2К × 16",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3828,
+        1585,
+        37,
+        29
+      ],
+      "text": "88",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3757,
+        1589,
+        37,
+        29
+      ],
+      "text": "49",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4250,
+        1608,
+        37,
+        29
+      ],
+      "text": "28",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4399,
+        1614,
+        266,
+        35
+      ],
+      "text": "Шина ответ. памяти",
+      "source": "vision",
+      "uncertain": true
+    },
+    {
+      "box": [
+        3991,
+        1615,
+        20,
+        28
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4362,
+        1615,
+        44,
+        34
+      ],
+      "text": "35",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3927,
+        1622,
+        37,
+        29
+      ],
+      "text": "89",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2768,
+        1626,
+        37,
+        29
+      ],
+      "text": "21",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2642,
+        1629,
+        37,
+        29
+      ],
+      "text": "76",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1776,
+        1632,
+        18,
+        26
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1185,
+        1634,
+        18,
+        26
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1880,
+        1634,
+        37,
+        29
+      ],
+      "text": "65",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        3120,
+        1634,
+        221,
+        39
+      ],
+      "text": "3.061.193.",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        1683,
+        1638,
+        26,
+        29
+      ],
+      "text": "9",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1065,
+        1641,
+        17,
+        26
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1295,
+        1645,
+        37,
+        29
+      ],
+      "text": "49",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3828,
+        1645,
+        37,
+        29
+      ],
+      "text": "89",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3756,
+        1646,
+        37,
+        29
+      ],
+      "text": "50",
+      "source": "vision"
+    },
+    {
+      "box": [
+        969,
+        1649,
+        26,
+        29
+      ],
+      "text": "9",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3829,
+        1701,
+        37,
+        29
+      ],
+      "text": "90",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3761,
+        1704,
+        37,
+        29
+      ],
+      "text": "51",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        4252,
+        1726,
+        37,
+        29
+      ],
+      "text": "29",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3993,
+        1737,
+        20,
+        28
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2771,
+        1747,
+        37,
+        29
+      ],
+      "text": "22",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        3929,
+        1747,
+        37,
+        29
+      ],
+      "text": "90",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        2643,
+        1750,
+        37,
+        29
+      ],
+      "text": "77",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1780,
+        1753,
+        18,
+        26
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4457,
+        1754,
+        226,
+        44
+      ],
+      "text": "Сокращения:",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1294,
+        1757,
+        37,
+        29
+      ],
+      "text": "50",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1883,
+        1757,
+        37,
+        29
+      ],
+      "text": "66",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        1188,
+        1760,
+        18,
+        26
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3830,
+        1760,
+        37,
+        29
+      ],
+      "text": "91",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        1069,
+        1762,
+        17,
+        26
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3762,
+        1762,
+        37,
+        29
+      ],
+      "text": "52",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        969,
+        1769,
+        26,
+        29
+      ],
+      "text": "10",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1683,
+        1769,
+        26,
+        29
+      ],
+      "text": "10",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4320,
+        1809,
+        314,
+        44
+      ],
+      "text": "1р. адресной маг. -",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3765,
+        1825,
+        37,
+        29
+      ],
+      "text": "53",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3828,
+        1828,
+        37,
+        29
+      ],
+      "text": "92",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4251,
+        1852,
+        37,
+        29
+      ],
+      "text": "30",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3992,
+        1854,
+        20,
+        28
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4395,
+        1859,
+        482,
+        40
+      ],
+      "text": "- 1р адресной магистрали",
+      "source": "vision"
+    },
+    {
+      "box": [
+        109,
+        1860,
+        37,
+        29
+      ],
+      "text": "12",
+      "source": "vision"
+    },
+    {
+      "box": [
+        198,
+        1861,
+        17,
+        28
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3930,
+        1868,
+        37,
+        29
+      ],
+      "text": "91",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2654,
+        1869,
+        37,
+        29
+      ],
+      "text": "78",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2770,
+        1869,
+        37,
+        29
+      ],
+      "text": "23",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        1884,
+        1876,
+        37,
+        29
+      ],
+      "text": "67",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1073,
+        1877,
+        17,
+        26
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1686,
+        1877,
+        26,
+        29
+      ],
+      "text": "11",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1781,
+        1877,
+        18,
+        26
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1193,
+        1879,
+        18,
+        26
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1297,
+        1882,
+        37,
+        29
+      ],
+      "text": "51",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3765,
+        1884,
+        37,
+        29
+      ],
+      "text": "54",
+      "source": "vision"
+    },
+    {
+      "box": [
+        974,
+        1885,
+        26,
+        29
+      ],
+      "text": "11",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3828,
+        1886,
+        37,
+        29
+      ],
+      "text": "93",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4314,
+        1906,
+        314,
+        41
+      ],
+      "text": "1р. инф. маг. пам. -",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3765,
+        1945,
+        37,
+        29
+      ],
+      "text": "55",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3828,
+        1945,
+        37,
+        29
+      ],
+      "text": "94",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4370,
+        1966,
+        428,
+        74
+      ],
+      "text": "- 1р информационной\nмагистрали памяти",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4254,
+        1968,
+        37,
+        29
+      ],
+      "text": "31",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3995,
+        1974,
+        20,
+        28
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2654,
+        1985,
+        37,
+        29
+      ],
+      "text": "79",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        3932,
+        1986,
+        37,
+        29
+      ],
+      "text": "92",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2770,
+        1989,
+        37,
+        29
+      ],
+      "text": "24",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        1783,
+        1995,
+        18,
+        26
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1887,
+        1996,
+        37,
+        29
+      ],
+      "text": "68",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1196,
+        1998,
+        18,
+        26
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1476,
+        1998,
+        25,
+        31
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1688,
+        1998,
+        26,
+        29
+      ],
+      "text": "12",
+      "source": "vision"
+    },
+    {
+      "box": [
+        767,
+        2002,
+        25,
+        31
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1076,
+        2002,
+        17,
+        26
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1300,
+        2002,
+        37,
+        29
+      ],
+      "text": "52",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1599,
+        2002,
+        25,
+        31
+      ],
+      "text": "4",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3765,
+        2003,
+        37,
+        29
+      ],
+      "text": "56",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3828,
+        2003,
+        37,
+        29
+      ],
+      "text": "95",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1422,
+        2005,
+        25,
+        31
+      ],
+      "text": "7",
+      "source": "vision"
+    },
+    {
+      "box": [
+        704,
+        2008,
+        25,
+        31
+      ],
+      "text": "11",
+      "source": "vision"
+    },
+    {
+      "box": [
+        977,
+        2008,
+        26,
+        29
+      ],
+      "text": "12",
+      "source": "vision"
+    },
+    {
+      "box": [
+        889,
+        2015,
+        25,
+        31
+      ],
+      "text": "4",
+      "source": "vision"
+    },
+    {
+      "box": [
+        114,
+        2042,
+        37,
+        29
+      ],
+      "text": "13",
+      "source": "vision"
+    },
+    {
+      "box": [
+        204,
+        2047,
+        17,
+        28
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        519,
+        2049,
+        25,
+        31
+      ],
+      "text": "&",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3732,
+        2064,
+        42,
+        31
+      ],
+      "text": "40",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3549,
+        2067,
+        42,
+        31
+      ],
+      "text": "37",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3607,
+        2067,
+        42,
+        31
+      ],
+      "text": "38",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3670,
+        2067,
+        42,
+        31
+      ],
+      "text": "39",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3370,
+        2071,
+        42,
+        31
+      ],
+      "text": "34",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3431,
+        2071,
+        42,
+        31
+      ],
+      "text": "35",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3487,
+        2071,
+        42,
+        31
+      ],
+      "text": "36",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3247,
+        2072,
+        42,
+        31
+      ],
+      "text": "32",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3309,
+        2072,
+        42,
+        31
+      ],
+      "text": "33",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3064,
+        2073,
+        42,
+        31
+      ],
+      "text": "29",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3128,
+        2073,
+        42,
+        31
+      ],
+      "text": "30",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3186,
+        2073,
+        42,
+        31
+      ],
+      "text": "31",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4328,
+        2073,
+        554,
+        49
+      ],
+      "text": "МС - магистральный элемент",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2997,
+        2074,
+        42,
+        31
+      ],
+      "text": "28",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2938,
+        2076,
+        42,
+        31
+      ],
+      "text": "27",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2876,
+        2078,
+        42,
+        31
+      ],
+      "text": "26",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2817,
+        2079,
+        42,
+        31
+      ],
+      "text": "25",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4256,
+        2095,
+        37,
+        29
+      ],
+      "text": "32",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3996,
+        2097,
+        20,
+        28
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3935,
+        2099,
+        37,
+        29
+      ],
+      "text": "93",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1787,
+        2118,
+        18,
+        26
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1198,
+        2121,
+        18,
+        26
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1304,
+        2121,
+        37,
+        29
+      ],
+      "text": "53",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        1887,
+        2121,
+        37,
+        29
+      ],
+      "text": "69",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1079,
+        2122,
+        17,
+        26
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1691,
+        2125,
+        26,
+        29
+      ],
+      "text": "13",
+      "source": "vision"
+    },
+    {
+      "box": [
+        980,
+        2128,
+        26,
+        29
+      ],
+      "text": "13",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3753,
+        2185,
+        40,
+        31
+      ],
+      "text": "55",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3695,
+        2188,
+        40,
+        31
+      ],
+      "text": "54",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3572,
+        2189,
+        40,
+        31
+      ],
+      "text": "52",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3635,
+        2189,
+        40,
+        31
+      ],
+      "text": "53",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3506,
+        2190,
+        40,
+        31
+      ],
+      "text": "51",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3448,
+        2191,
+        40,
+        31
+      ],
+      "text": "50",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3393,
+        2193,
+        40,
+        31
+      ],
+      "text": "49",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3331,
+        2195,
+        40,
+        31
+      ],
+      "text": "48",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3149,
+        2196,
+        40,
+        31
+      ],
+      "text": "45",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3210,
+        2196,
+        40,
+        31
+      ],
+      "text": "46",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3270,
+        2196,
+        40,
+        31
+      ],
+      "text": "47",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3025,
+        2198,
+        40,
+        31
+      ],
+      "text": "43",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3085,
+        2198,
+        40,
+        31
+      ],
+      "text": "44",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2963,
+        2199,
+        40,
+        31
+      ],
+      "text": "42",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2839,
+        2200,
+        39,
+        29
+      ],
+      "text": "40",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2902,
+        2200,
+        40,
+        31
+      ],
+      "text": "41",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4259,
+        2209,
+        37,
+        29
+      ],
+      "text": "33",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3998,
+        2219,
+        20,
+        28
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        119,
+        2226,
+        37,
+        29
+      ],
+      "text": "14",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        209,
+        2227,
+        17,
+        28
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3937,
+        2229,
+        37,
+        29
+      ],
+      "text": "94",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1894,
+        2239,
+        37,
+        29
+      ],
+      "text": "70",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1084,
+        2241,
+        17,
+        26
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1789,
+        2243,
+        18,
+        26
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1200,
+        2244,
+        18,
+        26
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1308,
+        2244,
+        37,
+        29
+      ],
+      "text": "54",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        1695,
+        2246,
+        26,
+        29
+      ],
+      "text": "14",
+      "source": "vision"
+    },
+    {
+      "box": [
+        986,
+        2255,
+        26,
+        29
+      ],
+      "text": "14",
+      "source": "vision"
+    },
+    {
+      "box": [
+        4259,
+        2333,
+        37,
+        29
+      ],
+      "text": "34",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        4001,
+        2342,
+        20,
+        28
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3938,
+        2353,
+        37,
+        29
+      ],
+      "text": "95",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1897,
+        2361,
+        37,
+        29
+      ],
+      "text": "71",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1794,
+        2362,
+        18,
+        26
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1313,
+        2365,
+        37,
+        29
+      ],
+      "text": "55",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1086,
+        2366,
+        17,
+        26
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1203,
+        2366,
+        18,
+        26
+      ],
+      "text": "F",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1697,
+        2371,
+        26,
+        29
+      ],
+      "text": "15",
+      "source": "vision"
+    },
+    {
+      "box": [
+        989,
+        2382,
+        26,
+        29
+      ],
+      "text": "15",
+      "source": "vision"
+    },
+    {
+      "box": [
+        117,
+        2406,
+        37,
+        29
+      ],
+      "text": "15",
+      "source": "vision"
+    },
+    {
+      "box": [
+        213,
+        2411,
+        17,
+        28
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        898,
+        2465,
+        25,
+        31
+      ],
+      "text": "C",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1610,
+        2465,
+        25,
+        31
+      ],
+      "text": "C",
+      "source": "vision"
+    },
+    {
+      "box": [
+        120,
+        2586,
+        37,
+        29
+      ],
+      "text": "16",
+      "source": "vision"
+    },
+    {
+      "box": [
+        217,
+        2592,
+        17,
+        28
+      ],
+      "text": "1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        133,
+        3008,
+        34,
+        32
+      ],
+      "text": "18",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        131,
+        3098,
+        36,
+        34
+      ],
+      "text": "17",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3810,
+        3140,
+        879,
+        72
+      ],
+      "text": "Блок интерфейсный памяти «Искра 015-93»",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3811,
+        3220,
+        764,
+        55
+      ],
+      "text": "Схема электрическая функциональная",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3866,
+        3290,
+        286,
+        48
+      ],
+      "text": "3.061.192. Э2",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        3852,
+        3337,
+        442,
+        52
+      ],
+      "text": "Устройство логическое.",
+      "source": "vision"
+    }
+  ],
+  "unreadable": [
+    {
+      "box": [
+        0,
+        615,
+        195,
+        38
+      ],
+      "reason": "Начало подписи обрезано левым краем скана."
+    },
+    {
+      "box": [
+        0,
+        1329,
+        279,
+        95
+      ],
+      "reason": "Начала двух строк обрезаны левым краем скана."
+    },
+    {
+      "box": [
+        541,
+        2839,
+        37,
+        21
+      ],
+      "reason": "Мелкий штриховой знак в нижнем логическом блоке не удалось надежно отличить от графического символа."
+    }
+  ],
+  "notes": "The far-left labels are clipped in the source. Some small marks and individual labels have not been conclusively verified; boxes drawn from the visual pass are approximate. Ellipses denote clipped text, not glyphs on the sheet."
+}

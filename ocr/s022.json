@@ -1,0 +1,1967 @@
+{
+  "id": "s022",
+  "file": "schematic/5.282.350 Э3 Устройство соединительное.jpg",
+  "imageSize": [
+    3507,
+    4961
+  ],
+  "status": "partial",
+  "methods": [
+    "Local Tesseract rus+eng, TSV, OMP_THREAD_LIMIT=1, whole-sheet sparse PSM 11 and 2× contrast-adjusted targeted crops with PSM 6 and 11",
+    "Image-reading tool called on a 990×1400 overview and 20 overlapping native-resolution crops, plus targeted title and parts-list crops; some renderings were stripped by the harness, so only available images were visually inspected"
+  ],
+  "blocks": [
+    {
+      "box": [
+        1180,
+        328,
+        43,
+        24
+      ],
+      "text": "-X9",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1591,
+        328,
+        43,
+        24
+      ],
+      "text": "-X10",
+      "source": "vision"
+    },
+    {
+      "box": [
+        997,
+        369,
+        74,
+        31
+      ],
+      "text": "Адрес",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1117,
+        369,
+        37,
+        31
+      ],
+      "text": "Конт",
+      "source": "vision",
+      "uncertain": true
+    },
+    {
+      "box": [
+        1215,
+        369,
+        62,
+        31
+      ],
+      "text": "Цепь",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1436,
+        369,
+        63,
+        31
+      ],
+      "text": "Цепь",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        1534,
+        369,
+        37,
+        31
+      ],
+      "text": "Конт",
+      "source": "vision",
+      "uncertain": true
+    },
+    {
+      "box": [
+        1602,
+        369,
+        68,
+        31
+      ],
+      "text": "Адрес",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1833,
+        369,
+        67,
+        31
+      ],
+      "text": "Адрес",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1161,
+        424,
+        143,
+        26
+      ],
+      "text": "Общий провод",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1125,
+        458,
+        11,
+        21
+      ],
+      "text": "2",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        1193,
+        458,
+        43,
+        26
+      ],
+      "text": "+5В",
+      "source": "vision"
+    },
+    {
+      "box": [
+        710,
+        463,
+        13,
+        22
+      ],
+      "text": "2",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        2758,
+        488,
+        13,
+        20
+      ],
+      "text": "1",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        1160,
+        491,
+        143,
+        26
+      ],
+      "text": "Общий провод",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1411,
+        501,
+        64,
+        26
+      ],
+      "text": "1МГц",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2358,
+        506,
+        12,
+        22
+      ],
+      "text": "3",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        1192,
+        524,
+        43,
+        26
+      ],
+      "text": "+5В",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1411,
+        534,
+        64,
+        26
+      ],
+      "text": "100кГц",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1191,
+        558,
+        80,
+        26
+      ],
+      "text": "+12,6В",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1411,
+        567,
+        64,
+        26
+      ],
+      "text": "10кГц",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1159,
+        592,
+        105,
+        26
+      ],
+      "text": "минус 27В",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1411,
+        600,
+        64,
+        26
+      ],
+      "text": "1кГц",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1158,
+        625,
+        143,
+        26
+      ],
+      "text": "Общий провод",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1411,
+        633,
+        64,
+        26
+      ],
+      "text": "500Гц",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1158,
+        658,
+        111,
+        26
+      ],
+      "text": "минус 12,6В",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1411,
+        666,
+        64,
+        26
+      ],
+      "text": "100Гц",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1157,
+        692,
+        135,
+        26
+      ],
+      "text": "Команда 8/16",
+      "source": "vision",
+      "uncertain": true
+    },
+    {
+      "box": [
+        1411,
+        699,
+        64,
+        26
+      ],
+      "text": "10Гц",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1157,
+        726,
+        96,
+        26
+      ],
+      "text": "минус 5В",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1411,
+        732,
+        64,
+        26
+      ],
+      "text": "1Гц",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1368,
+        765,
+        151,
+        26
+      ],
+      "text": "Импульс пробуж.",
+      "source": "vision",
+      "uncertain": true
+    },
+    {
+      "box": [
+        1976,
+        964,
+        22,
+        22
+      ],
+      "text": "12",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        709,
+        1065,
+        24,
+        24
+      ],
+      "text": "22",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        1933,
+        1097,
+        21,
+        20
+      ],
+      "text": "21",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        300,
+        1100,
+        23,
+        19
+      ],
+      "text": "24",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        2335,
+        1101,
+        22,
+        23
+      ],
+      "text": "24",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        299,
+        1131,
+        26,
+        21
+      ],
+      "text": "22",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        709,
+        1131,
+        22,
+        25
+      ],
+      "text": "22",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        234,
+        1133,
+        27,
+        23
+      ],
+      "text": "22",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        2740,
+        1150,
+        22,
+        20
+      ],
+      "text": "2",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        711,
+        1200,
+        21,
+        23
+      ],
+      "text": "24",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        1531,
+        1226,
+        19,
+        23
+      ],
+      "text": "25",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        2330,
+        1330,
+        24,
+        22
+      ],
+      "text": "24",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        2328,
+        1362,
+        24,
+        27
+      ],
+      "text": "29",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        245,
+        1365,
+        26,
+        22
+      ],
+      "text": "29",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        2736,
+        1378,
+        23,
+        24
+      ],
+      "text": "29",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        3130,
+        1383,
+        25,
+        20
+      ],
+      "text": "29",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        1929,
+        1395,
+        21,
+        19
+      ],
+      "text": "30",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        1926,
+        1457,
+        22,
+        20
+      ],
+      "text": "32",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        296,
+        1465,
+        26,
+        18
+      ],
+      "text": "32",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        3136,
+        1482,
+        18,
+        20
+      ],
+      "text": "32",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        1925,
+        1491,
+        27,
+        22
+      ],
+      "text": "33",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        2323,
+        1525,
+        25,
+        21
+      ],
+      "text": "34",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        1117,
+        1555,
+        25,
+        23
+      ],
+      "text": "35",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        2321,
+        1558,
+        28,
+        23
+      ],
+      "text": "35",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        3127,
+        1577,
+        24,
+        20
+      ],
+      "text": "35",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        2322,
+        1590,
+        25,
+        24
+      ],
+      "text": "36",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        298,
+        1596,
+        25,
+        23
+      ],
+      "text": "36",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        3128,
+        1607,
+        24,
+        23
+      ],
+      "text": "36",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        2732,
+        1608,
+        22,
+        18
+      ],
+      "text": "36",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        2731,
+        1637,
+        21,
+        21
+      ],
+      "text": "37",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        2319,
+        1688,
+        24,
+        23
+      ],
+      "text": "39",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        710,
+        1694,
+        24,
+        26
+      ],
+      "text": "39",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        2150,
+        1721,
+        96,
+        26
+      ],
+      "text": "минус 5В",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2317,
+        1723,
+        25,
+        20
+      ],
+      "text": "40",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        3164,
+        1739,
+        96,
+        26
+      ],
+      "text": "минус 5В",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3124,
+        1741,
+        25,
+        21
+      ],
+      "text": "40",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        2150,
+        1755,
+        143,
+        26
+      ],
+      "text": "Общий провод",
+      "source": "vision"
+    },
+    {
+      "box": [
+        302,
+        1761,
+        9,
+        23
+      ],
+      "text": "4",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        3164,
+        1771,
+        143,
+        26
+      ],
+      "text": "Общий провод",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1116,
+        1785,
+        23,
+        24
+      ],
+      "text": "42",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        2149,
+        1788,
+        111,
+        26
+      ],
+      "text": "минус 12,6В",
+      "source": "vision"
+    },
+    {
+      "box": [
+        299,
+        1792,
+        25,
+        23
+      ],
+      "text": "42",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        3163,
+        1803,
+        111,
+        26
+      ],
+      "text": "минус 12,6В",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1516,
+        1818,
+        22,
+        20
+      ],
+      "text": "43",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        2181,
+        1821,
+        80,
+        26
+      ],
+      "text": "+12,6В",
+      "source": "vision"
+    },
+    {
+      "box": [
+        298,
+        1827,
+        25,
+        23
+      ],
+      "text": "43",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        3195,
+        1835,
+        80,
+        26
+      ],
+      "text": "+12,6В",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2148,
+        1855,
+        105,
+        26
+      ],
+      "text": "минус 27В",
+      "source": "vision"
+    },
+    {
+      "box": [
+        299,
+        1860,
+        24,
+        22
+      ],
+      "text": "4",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        3162,
+        1867,
+        105,
+        26
+      ],
+      "text": "минус 27В",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1518,
+        1885,
+        11,
+        20
+      ],
+      "text": "4",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        2148,
+        1889,
+        143,
+        26
+      ],
+      "text": "Общий провод",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3162,
+        1899,
+        143,
+        26
+      ],
+      "text": "Общий провод",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1115,
+        1914,
+        24,
+        25
+      ],
+      "text": "45",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        1517,
+        1915,
+        23,
+        22
+      ],
+      "text": "46",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        2179,
+        1922,
+        43,
+        26
+      ],
+      "text": "+5В",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3193,
+        1931,
+        43,
+        26
+      ],
+      "text": "+5В",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1515,
+        1947,
+        28,
+        25
+      ],
+      "text": "47",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        1867,
+        1951,
+        26,
+        22
+      ],
+      "text": "47",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        711,
+        1952,
+        23,
+        21
+      ],
+      "text": "47",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        2147,
+        1955,
+        143,
+        26
+      ],
+      "text": "Общий провод",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3161,
+        1963,
+        143,
+        26
+      ],
+      "text": "Общий провод",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3121,
+        1966,
+        25,
+        20
+      ],
+      "text": "47",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        2178,
+        1989,
+        43,
+        26
+      ],
+      "text": "+5В",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2725,
+        1995,
+        24,
+        22
+      ],
+      "text": "48",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        3192,
+        1995,
+        43,
+        26
+      ],
+      "text": "+5В",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3118,
+        1998,
+        28,
+        22
+      ],
+      "text": "48",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        1942,
+        2178,
+        212,
+        34
+      ],
+      "text": "5.282.350 Э3.",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1832,
+        2202,
+        624,
+        55
+      ],
+      "text": "Устройство соединительное.",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        1823,
+        2254,
+        486,
+        43
+      ],
+      "text": "Схема электрическая",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        1870,
+        2307,
+        431,
+        36
+      ],
+      "text": "принципиальная",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        702,
+        2640,
+        35,
+        21
+      ],
+      "text": "-X1",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1142,
+        2640,
+        39,
+        22
+      ],
+      "text": "-X2",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1594,
+        2650,
+        36,
+        23
+      ],
+      "text": "-X3",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2091,
+        2652,
+        48,
+        22
+      ],
+      "text": "-X4",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        2546,
+        2652,
+        47,
+        29
+      ],
+      "text": "-X5",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        3023,
+        2654,
+        39,
+        24
+      ],
+      "text": "-X6",
+      "source": "vision"
+    },
+    {
+      "box": [
+        534,
+        2690,
+        62,
+        31
+      ],
+      "text": "Адрес",
+      "source": "vision"
+    },
+    {
+      "box": [
+        665,
+        2690,
+        34,
+        31
+      ],
+      "text": "Конт",
+      "source": "vision",
+      "uncertain": true
+    },
+    {
+      "box": [
+        735,
+        2690,
+        67,
+        31
+      ],
+      "text": "Цепь",
+      "source": "vision"
+    },
+    {
+      "box": [
+        958,
+        2690,
+        62,
+        31
+      ],
+      "text": "Цепь",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        1108,
+        2690,
+        34,
+        31
+      ],
+      "text": "Конт",
+      "source": "vision",
+      "uncertain": true
+    },
+    {
+      "box": [
+        1172,
+        2691,
+        65,
+        31
+      ],
+      "text": "Адрес",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1409,
+        2692,
+        59,
+        31
+      ],
+      "text": "Адрес",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1550,
+        2693,
+        33,
+        31
+      ],
+      "text": "Конт",
+      "source": "vision",
+      "uncertain": true
+    },
+    {
+      "box": [
+        1607,
+        2693,
+        55,
+        31
+      ],
+      "text": "Цепь",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        1892,
+        2695,
+        58,
+        31
+      ],
+      "text": "Цепь",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2038,
+        2696,
+        33,
+        31
+      ],
+      "text": "Конт",
+      "source": "vision",
+      "uncertain": true
+    },
+    {
+      "box": [
+        2102,
+        2696,
+        59,
+        31
+      ],
+      "text": "Адрес",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2380,
+        2698,
+        73,
+        31
+      ],
+      "text": "Адрес",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2518,
+        2699,
+        32,
+        31
+      ],
+      "text": "Конт",
+      "source": "vision",
+      "uncertain": true
+    },
+    {
+      "box": [
+        2577,
+        2699,
+        65,
+        31
+      ],
+      "text": "Цепь",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2854,
+        2701,
+        66,
+        31
+      ],
+      "text": "Цепь",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2999,
+        2702,
+        42,
+        31
+      ],
+      "text": "Конт",
+      "source": "vision",
+      "uncertain": true
+    },
+    {
+      "box": [
+        3059,
+        2702,
+        65,
+        31
+      ],
+      "text": "Адрес",
+      "source": "vision"
+    },
+    {
+      "box": [
+        715,
+        2737,
+        143,
+        26
+      ],
+      "text": "Общий провод",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1586,
+        2745,
+        143,
+        26
+      ],
+      "text": "Общий провод",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2562,
+        2755,
+        143,
+        26
+      ],
+      "text": "Общий провод",
+      "source": "vision"
+    },
+    {
+      "box": [
+        747,
+        2771,
+        43,
+        26
+      ],
+      "text": "+5В",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1618,
+        2779,
+        43,
+        26
+      ],
+      "text": "+5В",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2594,
+        2789,
+        43,
+        26
+      ],
+      "text": "+5В",
+      "source": "vision"
+    },
+    {
+      "box": [
+        715,
+        2806,
+        143,
+        26
+      ],
+      "text": "Общий провод",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1586,
+        2814,
+        143,
+        26
+      ],
+      "text": "Общий провод",
+      "source": "vision"
+    },
+    {
+      "box": [
+        3005,
+        2823,
+        13,
+        26
+      ],
+      "text": "3",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        2562,
+        2824,
+        143,
+        26
+      ],
+      "text": "Общий провод",
+      "source": "vision"
+    },
+    {
+      "box": [
+        747,
+        2841,
+        43,
+        26
+      ],
+      "text": "+5В",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1618,
+        2849,
+        43,
+        26
+      ],
+      "text": "+5В",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2594,
+        2859,
+        43,
+        26
+      ],
+      "text": "+5В",
+      "source": "vision"
+    },
+    {
+      "box": [
+        746,
+        2875,
+        80,
+        26
+      ],
+      "text": "+12,6В",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1617,
+        2883,
+        80,
+        26
+      ],
+      "text": "+12,6В",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2593,
+        2893,
+        80,
+        26
+      ],
+      "text": "+12,6В",
+      "source": "vision"
+    },
+    {
+      "box": [
+        714,
+        2909,
+        105,
+        26
+      ],
+      "text": "минус 27В",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1585,
+        2917,
+        105,
+        26
+      ],
+      "text": "минус 27В",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2561,
+        2927,
+        105,
+        26
+      ],
+      "text": "минус 27В",
+      "source": "vision"
+    },
+    {
+      "box": [
+        714,
+        2944,
+        143,
+        26
+      ],
+      "text": "Общий провод",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1585,
+        2952,
+        143,
+        26
+      ],
+      "text": "Общий провод",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2561,
+        2962,
+        143,
+        26
+      ],
+      "text": "Общий провод",
+      "source": "vision"
+    },
+    {
+      "box": [
+        714,
+        2979,
+        111,
+        26
+      ],
+      "text": "минус 12,6В",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1585,
+        2987,
+        111,
+        26
+      ],
+      "text": "минус 12,6В",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2561,
+        2997,
+        111,
+        26
+      ],
+      "text": "минус 12,6В",
+      "source": "vision"
+    },
+    {
+      "box": [
+        713,
+        3013,
+        135,
+        26
+      ],
+      "text": "Команда 8/16",
+      "source": "vision",
+      "uncertain": true
+    },
+    {
+      "box": [
+        1584,
+        3021,
+        135,
+        26
+      ],
+      "text": "Команда 8/16",
+      "source": "vision",
+      "uncertain": true
+    },
+    {
+      "box": [
+        2560,
+        3031,
+        135,
+        26
+      ],
+      "text": "Команда 8/16",
+      "source": "vision",
+      "uncertain": true
+    },
+    {
+      "box": [
+        713,
+        3047,
+        96,
+        26
+      ],
+      "text": "минус 5В",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1584,
+        3055,
+        96,
+        26
+      ],
+      "text": "минус 5В",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2560,
+        3065,
+        96,
+        26
+      ],
+      "text": "минус 5В",
+      "source": "vision"
+    },
+    {
+      "box": [
+        713,
+        3082,
+        143,
+        26
+      ],
+      "text": "Запрос доступа",
+      "source": "vision"
+    },
+    {
+      "box": [
+        985,
+        3087,
+        67,
+        26
+      ],
+      "text": "1МГц",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1882,
+        3088,
+        67,
+        26
+      ],
+      "text": "1МГц",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1584,
+        3090,
+        143,
+        26
+      ],
+      "text": "Запрос доступа",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2864,
+        3096,
+        67,
+        26
+      ],
+      "text": "1МГц",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2560,
+        3100,
+        143,
+        26
+      ],
+      "text": "Запрос доступа",
+      "source": "vision"
+    },
+    {
+      "box": [
+        713,
+        3117,
+        143,
+        26
+      ],
+      "text": "Разреш. доступа",
+      "source": "vision",
+      "uncertain": true
+    },
+    {
+      "box": [
+        973,
+        3121,
+        92,
+        26
+      ],
+      "text": "100кГц",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1870,
+        3122,
+        92,
+        26
+      ],
+      "text": "100кГц",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1584,
+        3125,
+        143,
+        26
+      ],
+      "text": "Разреш. доступа",
+      "source": "vision",
+      "uncertain": true
+    },
+    {
+      "box": [
+        2852,
+        3130,
+        92,
+        26
+      ],
+      "text": "100кГц",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2560,
+        3135,
+        143,
+        26
+      ],
+      "text": "Разреш. доступа",
+      "source": "vision",
+      "uncertain": true
+    },
+    {
+      "box": [
+        2042,
+        3296,
+        15,
+        14
+      ],
+      "text": "7",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        1108,
+        3868,
+        28,
+        22
+      ],
+      "text": "34",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        1116,
+        3969,
+        13,
+        20
+      ],
+      "text": "7",
+      "source": "ocr",
+      "uncertain": true
+    },
+    {
+      "box": [
+        2623,
+        4458,
+        36,
+        48
+      ],
+      "text": "Форм.",
+      "source": "vision",
+      "uncertain": true
+    },
+    {
+      "box": [
+        2665,
+        4459,
+        64,
+        45
+      ],
+      "text": "Позиц. обозн.",
+      "source": "vision",
+      "uncertain": true
+    },
+    {
+      "box": [
+        3243,
+        4462,
+        122,
+        32
+      ],
+      "text": "Примечание",
+      "source": "vision"
+    },
+    {
+      "box": [
+        2775,
+        4467,
+        212,
+        31
+      ],
+      "text": "Наименование",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        3192,
+        4474,
+        34,
+        25
+      ],
+      "text": "Кол.",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1700,
+        4498,
+        865,
+        38
+      ],
+      "text": "Условные сокращения и обозначения приведены в 3.030.006ТО",
+      "source": "vision",
+      "uncertain": true
+    },
+    {
+      "box": [
+        2765,
+        4518,
+        405,
+        31
+      ],
+      "text": "Розетка РППМ2-119 0.481.160-75",
+      "source": "vision",
+      "uncertain": true
+    },
+    {
+      "box": [
+        2663,
+        4522,
+        74,
+        22
+      ],
+      "text": "X1...X14",
+      "source": "vision",
+      "uncertain": true
+    },
+    {
+      "box": [
+        3194,
+        4525,
+        29,
+        22
+      ],
+      "text": "14",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1754,
+        4567,
+        211,
+        33
+      ],
+      "text": "5.282.350 Э3",
+      "source": "vision"
+    },
+    {
+      "box": [
+        1538,
+        4633,
+        510,
+        37
+      ],
+      "text": "Устройство соединительное",
+      "source": "ocr+vision"
+    },
+    {
+      "box": [
+        1485,
+        4693,
+        711,
+        37
+      ],
+      "text": "Схема электрическая принципиальная",
+      "source": "ocr+vision"
+    }
+  ],
+  "unreadable": [
+    {
+      "box": [
+        115,
+        320,
+        3225,
+        1725
+      ],
+      "reason": "Upper connector tables: remaining cells are untranscribed or too ambiguous to verify; not all crop renderings were available."
+    },
+    {
+      "box": [
+        486,
+        2640,
+        2735,
+        1730
+      ],
+      "reason": "Lower connector tables: remaining handwritten cells were not fully reconciled; this does not mark all of them illegible."
+    }
+  ],
+  "notes": [
+    "Partial transcription, not exhaustive. Most address cells, many signal and pin cells, and any unverified vertical or edge marks are omitted. Some manually positioned cell boxes are approximate.",
+    "A small set of plausible OCR-only pin numbers is preserved as uncertain. No text was filled in by extrapolating connector or pin sequences."
+  ]
+}

@@ -14,8 +14,17 @@
     </nav>
     <section class="viewer" aria-label="Просмотр схемы">
       <div id="viewport">
-        <img id="schematic" alt="" draggable="false" hidden>
+        <div id="sheet" hidden>
+          <img id="schematic" alt="" draggable="false">
+          <div id="text-layer"></div>
+        </div>
         <p id="status" role="status">Загрузка списка…</p>
+      </div>
+      <div id="text-popup" hidden>
+        <p id="popup-text" role="status"></p>
+        <button id="close-popup" type="button" aria-label="Закрыть текст" title="Закрыть">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+        </button>
       </div>
       <div class="controls" role="group" aria-label="Масштаб">
         <button id="zoom-in" type="button" aria-label="Приблизить" title="Приблизить" disabled>

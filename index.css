@@ -238,8 +238,6 @@ button:focus-visible { outline: 2px solid currentColor; outline-offset: -4px; }
 #text-popup:not([hidden]) {
   position: absolute;
   z-index: 2;
-  left: 16px;
-  bottom: 62px;
   display: flex;
   align-items: start;
   gap: 8px;
@@ -251,17 +249,56 @@ button:focus-visible { outline: 2px solid currentColor; outline-offset: -4px; }
   border-radius: 6px;
   background: white;
   box-shadow: 0 3px 12px rgb(0 0 0 / 12%);
-  overflow: auto;
 }
 
-#popup-text {
+#text-popup::before {
+  content: "";
+  position: absolute;
+  left: var(--arrow-x, 50%);
+  top: -6px;
+  width: 11px;
+  height: 11px;
+  translate: -50% 0;
+  rotate: 45deg;
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+  background: white;
+  pointer-events: none;
+}
+
+#text-popup.above::before {
+  top: auto;
+  bottom: -6px;
+  rotate: 225deg;
+}
+
+.popup-content {
   min-width: 0;
+  align-self: stretch;
   padding: 4px 6px;
-  white-space: pre-wrap;
+  overflow: auto;
   overflow-wrap: anywhere;
 }
 
+#popup-text { white-space: pre-wrap; }
+#component-source:not([hidden]) {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+#component-source svg {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+}
+
 #close-popup {
+  order: 1;
   display: grid;
   flex: none;
   place-items: center;

@@ -10,6 +10,7 @@ const textLayer = document.querySelector('#text-layer');
 const status = document.querySelector('#status');
 const textPopup = document.querySelector('#text-popup');
 const popupText = document.querySelector('#popup-text');
+const componentSource = document.querySelector('#component-source');
 const closePopup = document.querySelector('#close-popup');
 const filenameButton = document.querySelector('#filename');
 const filenamePopup = document.querySelector('#filename-popup');
@@ -27,6 +28,7 @@ const wheelHistoryInterval = 200;
 const schematicsByFilename = new Map();
 const schematicsById = new Map();
 const ocrBlocksByIndex = new Map();
+const popupsByBlock = new WeakMap();
 const defaultView = { x: 0, y: 0, scale: 1 };
 
 let selection;
@@ -41,11 +43,58 @@ let searchTimer;
 let searchController;
 let renderedQuery = '';
 let highlightedIndices = new Set();
+let tableRow = [];
 
-function showText(block) {
+function positionTextPopup() {
+  if (textPopup.hidden || !popupSource) return;
+
+  const bounds = viewport.getBoundingClientRect();
+  const anchor = popupSource.getBoundingClientRect();
+  const width = textPopup.offsetWidth;
+  const gap = 10;
+  const padding = 8;
+  const spaceAbove = anchor.top - bounds.top - gap - padding;
+  const spaceBelow = bounds.bottom - anchor.bottom - gap - padding;
+  textPopup.style.maxHeight = '';
+  const above = textPopup.offsetHeight > spaceBelow && spaceAbove > spaceBelow;
+  textPopup.style.maxHeight = `${Math.max(0, Math.floor(above ? spaceAbove : spaceBelow))}px`;
+  const height = textPopup.offsetHeight;
+  const center = (anchor.left + anchor.right) / 2 - bounds.left;
+  const left = Math.max(padding, Math.min(bounds.width - width - padding, center - width / 2));
+  const anchorY = above ? anchor.top - height - gap : anchor.bottom + gap;
+  const top = Math.max(padding, Math.min(bounds.height - height - padding, anchorY - bounds.top));
+
+  textPopup.style.left = `${left}px`;
+  textPopup.style.top = `${top}px`;
+  textPopup.style.setProperty('--arrow-x', `${Math.max(12, Math.min(width - 12, center - left))}px`);
+  textPopup.classList.toggle('above', above);
+}
+
+function showText(block, keyboard = false) {
   popupSource = block;
   textPopup.hidden = false;
-  popupText.textContent = block.getAttribute('aria-label');
+  const popup = popupsByBlock.get(block);
+  popupText.textContent = popup?.text ?? block.getAttribute('aria-label');
+  setComponentSource(popup);
+  if (keyboard) textPopup.focus({ preventScroll: true });
+  positionTextPopup();
+}
+
+function setComponentSource(popup) {
+  const source = schematicsById.get(popup?.tableSheetId);
+  componentSource.hidden = !source;
+  if (!source) {
+    componentSource.removeAttribute('href');
+    componentSource.onclick = null;
+    return;
+  }
+
+  componentSource.href = tableRowUrl(source, popup.row);
+  componentSource.onclick = event => {
+    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    navigateToTable(source, popup.row);
+  };
 }
 
 function hideText(restoreFocus = false) {
@@ -53,6 +102,7 @@ function hideText(restoreFocus = false) {
   textPopup.hidden = true;
   popupText.textContent = '';
   popupSource = null;
+  setComponentSource();
 }
 
 function showFilename(open) {
@@ -91,6 +141,38 @@ function fit() {
 
   sheet.style.width = `${naturalWidth * ratio}px`;
   sheet.style.height = `${naturalHeight * ratio}px`;
+  centerTable();
+  positionTextPopup();
+}
+
+function centerTable() {
+  if (!tableRow.length || drag?.moved || sheet.hidden) return;
+  const boxes = tableRow.map(index => ocrBlocksByIndex.get(String(index))).filter(Boolean);
+  if (!boxes.length) return;
+
+  const left = Math.min(...boxes.map(box => box.offsetLeft));
+  const right = Math.max(...boxes.map(box => box.offsetLeft + box.offsetWidth));
+  const top = Math.min(...boxes.map(box => box.offsetTop));
+  const bottom = Math.max(...boxes.map(box => box.offsetTop + box.offsetHeight));
+  const horizontalScale = viewport.clientWidth * 0.85 / Math.max(1, right - left);
+  const verticalScale = viewport.clientHeight * 0.75 / Math.max(1, bottom - top);
+  const nextScale = Math.max(minScale, Math.min(8, horizontalScale, verticalScale));
+  setView({
+    x: (sheet.offsetWidth - left - right) * nextScale / 2,
+    y: (sheet.offsetHeight - top - bottom) * nextScale / 2,
+    scale: nextScale,
+  });
+}
+
+function navigateToTable(source, indices) {
+  hideText();
+  viewport.focus({ preventScroll: true });
+  const changed = selection !== source;
+  openSchematic(source);
+  if (changed) setView(defaultView);
+  syncSelection(changed);
+  saveView(false, indices);
+  centerTable();
 }
 
 function setView(view) {
@@ -108,6 +190,7 @@ function zoom(factor, anchorX = 0, anchorY = 0, wheelTime = -Infinity) {
   const next = Math.max(minScale, Math.min(maxScale, scale * factor));
   if (next === scale) return;
 
+  hideText();
   const ratio = next / scale;
   x = anchorX + (x - anchorX) * ratio;
   y = anchorY + (y - anchorY) * ratio;
@@ -138,7 +221,7 @@ function syncHighlights() {
   highlightedIndices = matches;
 }
 
-function renderTextLayer(blocks) {
+function renderTextLayer(blocks, popups) {
   const { naturalWidth, naturalHeight } = image;
   const fragment = document.createDocumentFragment();
 
@@ -152,6 +235,7 @@ function renderTextLayer(blocks) {
     block.className = 'text-block';
     block.dataset.ocrIndex = index;
     ocrBlocksByIndex.set(block.dataset.ocrIndex, block);
+    if (popups?.[index]) popupsByBlock.set(block, popups[index]);
     block.setAttribute('aria-label', text);
     block.style.left = `${left / naturalWidth * 100}%`;
     block.style.top = `${top / naturalHeight * 100}%`;
@@ -159,7 +243,7 @@ function renderTextLayer(blocks) {
     block.style.height = `${height / naturalHeight * 100}%`;
     block.innerHTML = '<svg aria-hidden="true"><rect width="100%" height="100%" vector-effect="non-scaling-stroke"/></svg>';
     block.addEventListener('click', event => {
-      if (!event.detail) showText(block);
+      if (!event.detail) showText(block, true);
     });
     fragment.append(block);
   }
@@ -171,6 +255,7 @@ function renderTextLayer(blocks) {
 function stopOcr() {
   ocrController?.abort();
   ocrController = null;
+  tableRow = [];
   hideText();
   textLayer.replaceChildren();
   ocrBlocksByIndex.clear();
@@ -188,23 +273,39 @@ async function loadOcr(id) {
     const data = await response.json();
     if (signal.aborted || data?.id !== id || data.file !== schematicsById.get(id)?.path) return;
 
-    const { blocks, imageSize } = data;
+    const { blocks, imageSize, popups } = data;
     if (!Array.isArray(blocks) || imageSize?.[0] !== image.naturalWidth ||
       imageSize?.[1] !== image.naturalHeight) return;
 
-    renderTextLayer(blocks);
+    renderTextLayer(blocks, popups);
+    centerTable();
   } catch {
     // The image remains usable without an OCR overlay.
   }
 }
 
-function saveView(replace = false) {
-  lastWheelTime = -Infinity;
+function tableRowUrl(source, row) {
+  const url = new URL(location.href);
+  url.searchParams.set('file', source.filename);
+  url.searchParams.set('row', row.join(','));
+  for (const param of ['x', 'y', 'zoom']) url.searchParams.delete(param);
+  return url;
+}
+
+function currentViewUrl() {
   const url = new URL(location.href);
   url.searchParams.set('file', selection.filename);
+  url.searchParams.delete('row');
   url.searchParams.set('x', x);
   url.searchParams.set('y', y);
   url.searchParams.set('zoom', scale);
+  return url;
+}
+
+function saveView(replace = false, row = []) {
+  tableRow = row;
+  lastWheelTime = -Infinity;
+  const url = row.length ? tableRowUrl(selection, row) : currentViewUrl();
   if (url.href === location.href) return;
 
   if (replace) history.replaceState(history.state, '', url);
@@ -219,6 +320,7 @@ function viewNumber(params, name, fallback) {
 
 function restoreView() {
   if (drag) endDrag(drag.id, false);
+  hideText();
   lastWheelTime = -Infinity;
   const params = new URLSearchParams(location.search);
   const filename = params.get('file');
@@ -228,11 +330,15 @@ function restoreView() {
 
   const changed = next !== selection;
   openSchematic(next);
+  const rowParam = params.get('row');
+  const hasTableRow = requested && /^\d{1,5}(,\d{1,5}){0,15}$/.test(rowParam);
+  tableRow = hasTableRow ? rowParam.split(',') : [];
   setView(filename !== null && !requested ? defaultView : {
     x: viewNumber(params, 'x', defaultView.x),
     y: viewNumber(params, 'y', defaultView.y),
     scale: Math.max(minScale, Math.min(maxScale, viewNumber(params, 'zoom', defaultView.scale))),
   });
+  centerTable();
   syncSelection(changed);
 }
 
@@ -262,7 +368,7 @@ function indexSchematics({ files, pathsById }) {
 
   if (schematicsByFilename.size) {
     restoreView();
-    saveView(true);
+    if (!tableRow.length) saveView(true);
   } else {
     showStatus('В каталоге нет схем.');
   }
@@ -408,7 +514,10 @@ image.addEventListener('error', () => {
 
 zoomIn.addEventListener('click', () => zoom(zoomStep));
 zoomOut.addEventListener('click', () => zoom(1 / zoomStep));
-reset.addEventListener('click', resetView);
+reset.addEventListener('click', () => {
+  hideText();
+  resetView();
+});
 closePopup.addEventListener('click', () => hideText(true));
 filenameButton.addEventListener('click', () => showFilename(filenamePopup.hidden));
 document.addEventListener('pointerdown', event => {
@@ -417,7 +526,7 @@ document.addEventListener('pointerdown', event => {
 document.addEventListener('keydown', event => {
   if (event.key !== 'Escape') return;
   if (!filenamePopup.hidden) showFilename(false);
-  else if (!textPopup.hidden) hideText(document.activeElement === closePopup);
+  else if (!textPopup.hidden) hideText(textPopup.contains(document.activeElement));
 });
 
 viewport.addEventListener('wheel', event => {
@@ -431,6 +540,23 @@ viewport.addEventListener('wheel', event => {
     event.timeStamp);
 }, { passive: false });
 
+function textBlockAt(clientX, clientY) {
+  let nearestBlock;
+  let nearestDistance = Infinity;
+  for (const element of document.elementsFromPoint(clientX, clientY)) {
+    if (!element.matches('.text-block') || !textLayer.contains(element)) continue;
+    const { left, top, width, height } = element.getBoundingClientRect();
+    const offsetX = (clientX - left) / width - 0.5;
+    const offsetY = (clientY - top) / height - 0.5;
+    const distance = Math.hypot(offsetX, offsetY);
+    if (distance < nearestDistance) {
+      nearestBlock = element;
+      nearestDistance = distance;
+    }
+  }
+  return nearestBlock;
+}
+
 viewport.addEventListener('pointerdown', event => {
   if (sheet.hidden || drag || event.button !== 0) return;
   event.preventDefault();
@@ -438,7 +564,7 @@ viewport.addEventListener('pointerdown', event => {
     id: event.pointerId,
     x: event.clientX,
     y: event.clientY,
-    block: event.target.closest('.text-block'),
+    block: textBlockAt(event.clientX, event.clientY),
     moved: false,
   };
   viewport.setPointerCapture(drag.id);
@@ -452,6 +578,7 @@ viewport.addEventListener('pointermove', event => {
   if (drag?.id !== event.pointerId) return;
   if (!drag.moved) {
     if (pointerDistance(event) < dragThreshold) return;
+    hideText();
     const transform = new DOMMatrixReadOnly(getComputedStyle(sheet).transform);
     x = transform.e;
     y = transform.f;
@@ -479,7 +606,7 @@ viewport.addEventListener('pointerup', event => {
   if (drag?.id !== event.pointerId) return;
   const { block, moved } = drag;
   const clicked = !moved && pointerDistance(event) < dragThreshold;
-  const hit = clicked && document.elementFromPoint(event.clientX, event.clientY);
+  const hit = clicked && textBlockAt(event.clientX, event.clientY);
   endDrag(event.pointerId);
   if (hit && hit === block) showText(block);
   else if (clicked) hideText();

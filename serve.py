@@ -33,13 +33,18 @@ from werkzeug.http import parse_accept_header
 
 
 ROOT = Path(__file__).resolve().parent
+METADATA = ROOT / "metadata"
 
 
 # =============================================================================
 # Schematic catalog
 # =============================================================================
 
-catalog = json.loads((ROOT / "catalog.json").read_text(encoding="utf-8"))
+def read_json(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+catalog = read_json(METADATA / "catalog.json")
 groups = catalog["files"]
 filenames = {key: Path(path).name for key, path in catalog["pathsById"].items()}
 
@@ -62,13 +67,10 @@ def normalize(text):
 
 
 def read_ocr(key):
-    source = ROOT / "ocr" / f"{key}.json"
-
     try:
-        data = json.loads(source.read_text(encoding="utf-8"))
+        data = read_json(METADATA / "ocr" / f"{key}.json")
     except (OSError, ValueError):
         return {}
-
     blocks = data.get("blocks") if isinstance(data, dict) else None
     if not isinstance(blocks, list):
         return {}
@@ -301,14 +303,17 @@ routes = [
     for url, filename in (
         ("/index.css", "index.css"),
         ("/index.js", "index.js"),
-        ("/catalog.json", "catalog.json"),
+        ("/catalog.json", "metadata/catalog.json"),
     )
 ]
-routes.extend([Route("/", viewer_page), Route("/index.html", viewer_page)])
+routes.extend([
+    Route("/", viewer_page),
+    Route("/index.html", viewer_page),
+    Mount("/ocr", StaticFiles(directory=METADATA / "ocr")),
+])
 
-for directory in ("ocr", "schematic"):
-    if (ROOT / directory).is_dir():
-        routes.append(Mount(f"/{directory}", StaticFiles(directory=ROOT / directory)))
+if (ROOT / "schematic").is_dir():
+    routes.append(Mount("/schematic", StaticFiles(directory=ROOT / "schematic")))
 
 @asynccontextmanager
 async def lifespan(_app):

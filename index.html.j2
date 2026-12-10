@@ -56,16 +56,22 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
         </button>
       </div>
-      <div class="controls" role="group" aria-label="Масштаб">
-        <button id="zoom-in" type="button" aria-label="Приблизить" title="Приблизить" disabled>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg>
-        </button>
-        <button id="zoom-out" type="button" aria-label="Отдалить" title="Отдалить" disabled>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg>
-        </button>
-        <button id="reset" type="button" aria-label="Вписать в окно" title="Вписать в окно" disabled>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg>
-        </button>
+      <div class="viewer-toolbar">
+        <div class="filename-display" hidden>
+          <button id="filename" type="button" aria-expanded="false" aria-controls="filename-popup"></button>
+          <p id="filename-popup" hidden></p>
+        </div>
+        <div class="controls" role="group" aria-label="Масштаб">
+          <button id="zoom-in" type="button" aria-label="Приблизить" title="Приблизить" disabled>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg>
+          </button>
+          <button id="zoom-out" type="button" aria-label="Отдалить" title="Отдалить" disabled>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg>
+          </button>
+          <button id="reset" type="button" aria-label="Вписать в окно" title="Вписать в окно" disabled>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg>
+          </button>
+        </div>
       </div>
     </section>
   </main>

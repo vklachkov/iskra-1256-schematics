@@ -11,6 +11,8 @@ const status = document.querySelector('#status');
 const textPopup = document.querySelector('#text-popup');
 const popupText = document.querySelector('#popup-text');
 const closePopup = document.querySelector('#close-popup');
+const filenameButton = document.querySelector('#filename');
+const filenamePopup = document.querySelector('#filename-popup');
 const zoomIn = document.querySelector('#zoom-in');
 const zoomOut = document.querySelector('#zoom-out');
 const reset = document.querySelector('#reset');
@@ -51,6 +53,11 @@ function hideText(restoreFocus = false) {
   textPopup.hidden = true;
   popupText.textContent = '';
   popupSource = null;
+}
+
+function showFilename(open) {
+  filenamePopup.hidden = !open;
+  filenameButton.setAttribute('aria-expanded', String(open));
 }
 
 function showStatus(message) {
@@ -233,6 +240,10 @@ function openSchematic(next) {
   if (selection === next && image.hasAttribute('src')) return;
 
   selection = next;
+  filenameButton.textContent = next.label;
+  filenamePopup.textContent = next.label;
+  filenameButton.parentElement.hidden = false;
+  showFilename(false);
   stopOcr();
   showStatus('Загрузка схемы…');
   image.alt = next.label;
@@ -399,8 +410,14 @@ zoomIn.addEventListener('click', () => zoom(zoomStep));
 zoomOut.addEventListener('click', () => zoom(1 / zoomStep));
 reset.addEventListener('click', resetView);
 closePopup.addEventListener('click', () => hideText(true));
+filenameButton.addEventListener('click', () => showFilename(filenamePopup.hidden));
+document.addEventListener('pointerdown', event => {
+  if (!filenamePopup.hidden && !filenameButton.parentElement.contains(event.target)) showFilename(false);
+});
 document.addEventListener('keydown', event => {
-  if (event.key === 'Escape' && !textPopup.hidden) hideText(document.activeElement === closePopup);
+  if (event.key !== 'Escape') return;
+  if (!filenamePopup.hidden) showFilename(false);
+  else if (!textPopup.hidden) hideText(document.activeElement === closePopup);
 });
 
 viewport.addEventListener('wheel', event => {

@@ -19,14 +19,18 @@ const maxScale = 32;
 const zoomStep = 1.25;
 const sheetPadding = 16;
 const dragThreshold = 5;
+const wheelHistoryInterval = 200;
+const schematicsByFilename = new Map();
+const defaultView = { x: 0, y: 0, scale: 1 };
 
 let selection;
 let ocrController;
 let drag;
-let scale = 1;
-let x = 0;
-let y = 0;
+let scale = defaultView.scale;
+let x = defaultView.x;
+let y = defaultView.y;
 let popupSource;
+let lastWheelTime = -Infinity;
 
 function showText(block) {
   popupSource = block;
@@ -74,20 +78,28 @@ function fit() {
   sheet.style.height = `${naturalHeight * ratio}px`;
 }
 
-function resetView() {
-  scale = 1;
-  x = y = 0;
+function setView(view) {
+  ({ x, y, scale } = view);
   render();
 }
 
-function zoom(factor, anchorX = 0, anchorY = 0) {
+function resetView() {
+  setView(defaultView);
+  saveView();
+}
+
+function zoom(factor, anchorX = 0, anchorY = 0, wheelTime = -Infinity) {
   if (sheet.hidden) return;
   const next = Math.max(minScale, Math.min(maxScale, scale * factor));
+  if (next === scale) return;
+
   const ratio = next / scale;
   x = anchorX + (x - anchorX) * ratio;
   y = anchorY + (y - anchorY) * ratio;
   scale = next;
   render();
+  saveView(wheelTime - lastWheelTime < wheelHistoryInterval);
+  lastWheelTime = wheelTime;
 }
 
 function validTextBox(box, imageWidth, imageHeight) {
@@ -153,33 +165,59 @@ async function loadOcr(id) {
   }
 }
 
-function updateFileUrl(filename) {
+function saveView(replace = false) {
+  lastWheelTime = -Infinity;
   const url = new URL(location.href);
-  if (url.searchParams.get('file') === filename) return;
+  url.searchParams.set('file', selection.filename);
+  url.searchParams.set('x', x);
+  url.searchParams.set('y', y);
+  url.searchParams.set('zoom', scale);
+  if (url.href === location.href) return;
 
-  url.searchParams.set('file', filename);
-  history.replaceState(history.state, '', url);
+  if (replace) history.replaceState(history.state, '', url);
+  else history.pushState(history.state, '', url);
 }
 
-function openSchematic(button, id, filename) {
-  if (selection?.button === button && image.hasAttribute('src')) return;
+function viewNumber(params, name, fallback) {
+  const value = params.get(name)?.trim();
+  const number = value ? Number(value) : NaN;
+  return Math.abs(number) <= Number.MAX_SAFE_INTEGER ? number : fallback;
+}
 
+function restoreView() {
+  if (drag) endDrag(drag.id, false);
+  lastWheelTime = -Infinity;
+  const params = new URLSearchParams(location.search);
+  const filename = params.get('file');
+  const requested = schematicsByFilename.get(filename);
+  const next = requested ?? schematicsByFilename.values().next().value;
+  if (!next) return;
+
+  const changed = next !== selection;
+  openSchematic(next);
+  setView(filename !== null && !requested ? defaultView : {
+    x: viewNumber(params, 'x', defaultView.x),
+    y: viewNumber(params, 'y', defaultView.y),
+    scale: Math.max(minScale, Math.min(maxScale, viewNumber(params, 'zoom', defaultView.scale))),
+  });
+  if (changed) next.button.scrollIntoView({ block: 'nearest' });
+}
+
+function openSchematic(next) {
+  if (selection === next && image.hasAttribute('src')) return;
+
+  const { button, id } = next;
   selection?.button.removeAttribute('aria-current');
-  selection = { button, id };
+  selection = next;
   button.setAttribute('aria-current', 'true');
 
-  if (drag) endDrag(drag.id);
   stopOcr();
   showStatus('Загрузка схемы…');
   image.alt = button.textContent;
   image.src = pathsById[id].split('/').map(encodeURIComponent).join('/');
-  updateFileUrl(filename);
 }
 
 function renderSchematics() {
-  const requested = new URLSearchParams(location.search).get('file');
-  let selected;
-
   for (const [title, ids] of Object.entries(files)) {
     if (!ids.length) continue;
 
@@ -194,8 +232,15 @@ function renderSchematics() {
       const button = document.createElement('button');
       button.type = 'button';
       button.textContent = filename.replace(/\.[^.]+$/, '');
-      button.addEventListener('click', () => openSchematic(button, id, filename));
-      if (!selected && filename === requested) selected = button;
+      const entry = { button, id, filename };
+      if (!schematicsByFilename.has(filename)) schematicsByFilename.set(filename, entry);
+      button.addEventListener('click', () => {
+        if (selection === entry && image.hasAttribute('src')) return;
+        if (drag) endDrag(drag.id);
+        const changed = selection !== entry;
+        openSchematic(entry);
+        if (changed) resetView();
+      });
       item.append(button);
       items.append(item);
     }
@@ -204,18 +249,21 @@ function renderSchematics() {
     list.append(section);
   }
 
-  const initial = selected ?? list.querySelector('button');
-  if (initial) initial.click();
-  else showStatus('В каталоге нет схем.');
-  selected?.scrollIntoView({ block: 'nearest' });
+  if (schematicsByFilename.size) {
+    restoreView();
+    saveView(true);
+  } else {
+    showStatus('В каталоге нет схем.');
+  }
 }
+
+window.addEventListener('popstate', restoreView);
 
 image.addEventListener('load', () => {
   if (!selection) return;
 
   showStatus('');
   fit();
-  resetView();
   loadOcr(selection.id);
 });
 
@@ -240,7 +288,8 @@ viewport.addEventListener('wheel', event => {
   const step = event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? rect.height : 1;
   zoom(Math.exp(-event.deltaY * step * 0.002),
     event.clientX - rect.left - rect.width / 2,
-    event.clientY - rect.top - rect.height / 2);
+    event.clientY - rect.top - rect.height / 2,
+    event.timeStamp);
 }, { passive: false });
 
 viewport.addEventListener('pointerdown', event => {
@@ -278,11 +327,13 @@ viewport.addEventListener('pointermove', event => {
   render();
 });
 
-function endDrag(id) {
+function endDrag(id, save = true) {
   if (drag?.id !== id) return;
+  const { moved } = drag;
   drag = null;
   viewport.classList.remove('dragging');
   if (viewport.hasPointerCapture(id)) viewport.releasePointerCapture(id);
+  if (save && moved) saveView();
 }
 
 viewport.addEventListener('pointerup', event => {

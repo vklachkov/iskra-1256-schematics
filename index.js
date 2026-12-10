@@ -1,6 +1,8 @@
-import { files, pathsById } from './files.js';
-
 const list = document.querySelector('#schematics');
+const searchForm = document.querySelector('#search-form');
+const searchInput = document.querySelector('#search-query');
+const clearSearch = document.querySelector('#clear-search');
+const searchStatus = document.querySelector('#search-status');
 const viewport = document.querySelector('#viewport');
 const sheet = document.querySelector('#sheet');
 const image = document.querySelector('#schematic');
@@ -13,7 +15,7 @@ const zoomIn = document.querySelector('#zoom-in');
 const zoomOut = document.querySelector('#zoom-out');
 const reset = document.querySelector('#reset');
 
-const collator = new Intl.Collator('ru', { numeric: true });
+const searchDelay = 180;
 const minScale = 0.25;
 const maxScale = 32;
 const zoomStep = 1.25;
@@ -21,6 +23,8 @@ const sheetPadding = 16;
 const dragThreshold = 5;
 const wheelHistoryInterval = 200;
 const schematicsByFilename = new Map();
+const schematicsById = new Map();
+const ocrBlocksByIndex = new Map();
 const defaultView = { x: 0, y: 0, scale: 1 };
 
 let selection;
@@ -31,6 +35,10 @@ let x = defaultView.x;
 let y = defaultView.y;
 let popupSource;
 let lastWheelTime = -Infinity;
+let searchTimer;
+let searchController;
+let renderedQuery = '';
+let highlightedIndices = new Set();
 
 function showText(block) {
   popupSource = block;
@@ -110,11 +118,24 @@ function validTextBox(box, imageWidth, imageHeight) {
     left + width <= imageWidth && top + height <= imageHeight;
 }
 
+function syncHighlights() {
+  if (!ocrBlocksByIndex.size) return;
+  const result = selection && list.querySelector(`button[data-schematic="${CSS.escape(selection.id)}"][data-matches]`);
+  const matches = new Set(result?.dataset.matches.split(' '));
+  for (const index of highlightedIndices) {
+    if (!matches.has(index)) ocrBlocksByIndex.get(index)?.classList.remove('search-match');
+  }
+  for (const index of matches) {
+    if (!highlightedIndices.has(index)) ocrBlocksByIndex.get(index)?.classList.add('search-match');
+  }
+  highlightedIndices = matches;
+}
+
 function renderTextLayer(blocks) {
   const { naturalWidth, naturalHeight } = image;
   const fragment = document.createDocumentFragment();
 
-  for (const entry of blocks) {
+  for (const [index, entry] of blocks.entries()) {
     const { box, text } = entry ?? {};
     if (typeof text !== 'string' || !text.trim() || !validTextBox(box, naturalWidth, naturalHeight)) continue;
 
@@ -122,6 +143,8 @@ function renderTextLayer(blocks) {
     const block = document.createElement('button');
     block.type = 'button';
     block.className = 'text-block';
+    block.dataset.ocrIndex = index;
+    ocrBlocksByIndex.set(block.dataset.ocrIndex, block);
     block.setAttribute('aria-label', text);
     block.style.left = `${left / naturalWidth * 100}%`;
     block.style.top = `${top / naturalHeight * 100}%`;
@@ -135,6 +158,7 @@ function renderTextLayer(blocks) {
   }
 
   textLayer.replaceChildren(fragment);
+  syncHighlights();
 }
 
 function stopOcr() {
@@ -142,6 +166,8 @@ function stopOcr() {
   ocrController = null;
   hideText();
   textLayer.replaceChildren();
+  ocrBlocksByIndex.clear();
+  highlightedIndices.clear();
 }
 
 async function loadOcr(id) {
@@ -153,7 +179,7 @@ async function loadOcr(id) {
     if (!response.ok) return;
 
     const data = await response.json();
-    if (signal.aborted || data?.id !== id || data.file !== pathsById[id]) return;
+    if (signal.aborted || data?.id !== id || data.file !== schematicsById.get(id)?.path) return;
 
     const { blocks, imageSize } = data;
     if (!Array.isArray(blocks) || imageSize?.[0] !== image.naturalWidth ||
@@ -200,53 +226,27 @@ function restoreView() {
     y: viewNumber(params, 'y', defaultView.y),
     scale: Math.max(minScale, Math.min(maxScale, viewNumber(params, 'zoom', defaultView.scale))),
   });
-  if (changed) next.button.scrollIntoView({ block: 'nearest' });
+  syncSelection(changed);
 }
 
 function openSchematic(next) {
   if (selection === next && image.hasAttribute('src')) return;
 
-  const { button, id } = next;
-  selection?.button.removeAttribute('aria-current');
   selection = next;
-  button.setAttribute('aria-current', 'true');
-
   stopOcr();
   showStatus('Загрузка схемы…');
-  image.alt = button.textContent;
-  image.src = pathsById[id].split('/').map(encodeURIComponent).join('/');
+  image.alt = next.label;
+  image.src = next.path.split('/').map(encodeURIComponent).join('/');
 }
 
-function renderSchematics() {
-  for (const [title, ids] of Object.entries(files)) {
-    if (!ids.length) continue;
-
-    const section = document.createElement('section');
-    const heading = document.createElement('h2');
-    const items = document.createElement('ul');
-    heading.textContent = title;
-
-    for (const id of [...ids].sort((a, b) => collator.compare(pathsById[a], pathsById[b]))) {
-      const filename = pathsById[id].split('/').at(-1);
-      const item = document.createElement('li');
-      const button = document.createElement('button');
-      button.type = 'button';
-      button.textContent = filename.replace(/\.[^.]+$/, '');
-      const entry = { button, id, filename };
-      if (!schematicsByFilename.has(filename)) schematicsByFilename.set(filename, entry);
-      button.addEventListener('click', () => {
-        if (selection === entry && image.hasAttribute('src')) return;
-        if (drag) endDrag(drag.id);
-        const changed = selection !== entry;
-        openSchematic(entry);
-        if (changed) resetView();
-      });
-      item.append(button);
-      items.append(item);
-    }
-
-    section.append(heading, items);
-    list.append(section);
+function indexSchematics({ files, pathsById }) {
+  for (const id of Object.values(files).flat()) {
+    if (schematicsById.has(id)) continue;
+    const path = pathsById[id];
+    const filename = path.split('/').at(-1);
+    const entry = { id, path, filename, label: filename.replace(/\.[^.]+$/, '') };
+    schematicsById.set(id, entry);
+    schematicsByFilename.set(filename, entry);
   }
 
   if (schematicsByFilename.size) {
@@ -257,7 +257,129 @@ function renderSchematics() {
   }
 }
 
-window.addEventListener('popstate', restoreView);
+let previousSchematic;
+
+function syncSelection(scroll = false) {
+  let previous = list.querySelector('#previous-schematic');
+  const buttons = [...list.querySelectorAll('button[data-schematic]')]
+    .filter(button => !previous?.contains(button));
+  const inResults = entry => buttons.some(button => button.dataset.schematic === entry.id);
+
+  if (selection && !inResults(selection)) previousSchematic = selection;
+  if (!previousSchematic || inResults(previousSchematic)) {
+    previous?.remove();
+  } else {
+    if (!previous) {
+      previous = document.createElement('section');
+      previous.id = 'previous-schematic';
+      previous.innerHTML = '<h2>Ранее открытый файл</h2><ul><li><button type="button"></button></li></ul>';
+      list.prepend(previous);
+    }
+    const button = previous.querySelector('button');
+    button.dataset.schematic = previousSchematic.id;
+    button.textContent = previousSchematic.label;
+    buttons.unshift(button);
+  }
+
+  let active;
+  for (const button of buttons) {
+    if (button.dataset.schematic === selection?.id) {
+      button.setAttribute('aria-current', 'true');
+      active ??= button;
+    } else {
+      button.removeAttribute('aria-current');
+    }
+  }
+  if (scroll) active?.scrollIntoView({ block: 'nearest' });
+}
+
+function showSearchStatus(message = '') {
+  searchStatus.textContent = message;
+  searchStatus.hidden = !message;
+}
+
+async function refreshResults(query) {
+  const controller = new AbortController();
+  searchController = controller;
+  const url = new URL(location.href);
+  if (query) url.searchParams.set('q', query);
+  else url.searchParams.delete('q');
+
+  try {
+    const response = await fetch(url, { signal: controller.signal });
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    const html = await response.text();
+    if (controller.signal.aborted) return;
+    const page = new DOMParser().parseFromString(html, 'text/html');
+    const results = page.querySelector('#schematics');
+    if (!results) throw new Error('Missing search results');
+    list.replaceChildren(...results.childNodes);
+    renderedQuery = query;
+    syncSelection();
+    syncHighlights();
+    list.scrollTop = 0;
+    showSearchStatus();
+  } catch {
+    if (!controller.signal.aborted) showSearchStatus('Не удалось обновить результаты.');
+  }
+}
+
+function pageQuery() {
+  return new URLSearchParams(location.search).get('q')?.trim() ?? '';
+}
+
+function updateSearch({ delay = 0, save = false } = {}) {
+  clearTimeout(searchTimer);
+  searchController?.abort();
+  clearSearch.disabled = !searchInput.value;
+  if (!searchStatus.hidden) showSearchStatus();
+  const query = searchInput.value.trim();
+  const apply = () => {
+    if (save) {
+      const url = new URL(location.href);
+      if (query) url.searchParams.set('q', query);
+      else url.searchParams.delete('q');
+      if (location.href !== url.href) history.replaceState(history.state, '', url);
+    }
+    if (query !== renderedQuery) refreshResults(query);
+  };
+  if (delay) searchTimer = setTimeout(apply, delay);
+  else apply();
+}
+
+list.addEventListener('scroll', () => {
+  searchForm.classList.toggle('scrolled', list.scrollTop > 0);
+});
+
+list.addEventListener('click', event => {
+  const entry = schematicsById.get(event.target.closest('button[data-schematic]')?.dataset.schematic);
+  if (!entry || (selection === entry && image.hasAttribute('src'))) return;
+  if (drag) endDrag(drag.id);
+  const changed = selection !== entry;
+  openSchematic(entry);
+  syncSelection();
+  if (changed) resetView();
+});
+
+searchInput.addEventListener('input', event => {
+  if (!event.isComposing) updateSearch({ delay: searchDelay, save: true });
+});
+searchForm.addEventListener('submit', event => {
+  event.preventDefault();
+  updateSearch({ save: true });
+});
+clearSearch.addEventListener('click', () => {
+  searchInput.value = '';
+  updateSearch({ save: true });
+  searchInput.focus();
+});
+window.addEventListener('popstate', () => {
+  restoreView();
+  if (searchInput.value.trim() !== pageQuery()) {
+    searchInput.value = pageQuery();
+    updateSearch();
+  }
+});
 
 image.addEventListener('load', () => {
   if (!selection) return;
@@ -351,4 +473,13 @@ for (const type of ['pointercancel', 'lostpointercapture']) {
 }
 
 new ResizeObserver(fit).observe(viewport);
-renderSchematics();
+renderedQuery = pageQuery();
+searchInput.value = renderedQuery;
+clearSearch.disabled = !renderedQuery;
+try {
+  const response = await fetch('catalog.json');
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  indexSchematics(await response.json());
+} catch {
+  showStatus('Не удалось загрузить каталог схем.');
+}

@@ -1,6 +1,6 @@
 # Просмотрщик схем «Искра 1256»
 
-Для работы требуются [схемы с Яндекс Диска](https://disk.yandex.ru/d/U81a61t3TsMoyQ/%D0%A1%D1%85%D0%B5%D0%BC%D1%8B) в папке `schematic/` рядом с `index.html`.
+Для работы требуются [схемы с Яндекс Диска](https://disk.yandex.ru/d/U81a61t3TsMoyQ/%D0%A1%D1%85%D0%B5%D0%BC%D1%8B) в папке `schematic/` рядом с `serve.py`.
 
 Для запуска нужен [uv](https://docs.astral.sh/uv/):
 

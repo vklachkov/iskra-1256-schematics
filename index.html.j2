@@ -10,7 +10,37 @@
 <body>
   <main class="workspace">
     <nav class="sidebar" aria-label="Схемы">
-      <div id="schematics"></div>
+      <form id="search-form" role="search" aria-label="Поиск по схемам">
+        <div class="search-field">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 5 5"/></svg>
+          <input id="search-query" type="text" name="q" maxlength="{{ max_query_length }}" autocomplete="off" aria-label="Поиск по схемам" placeholder="Поиск по схемам">
+        </div>
+        <button id="clear-search" type="button" disabled>Очистить</button>
+      </form>
+      <p id="search-status" role="status" hidden></p>
+      {% macro schematic_button(id, matches=()) %}
+        <li><button type="button" data-schematic="{{ id }}"{% if matches %} data-matches="{{ matches | join(' ') }}"{% endif %}>{{ labels[id] }}</button></li>
+      {% endmacro %}
+      <div id="schematics">
+        {% if previous %}
+        <section id="previous-schematic">
+          <h2>Ранее открытый файл</h2>
+          <ul>{{ schematic_button(previous) }}</ul>
+        </section>
+        {% endif %}
+        {% for title, ids in results.items() %}
+        <section>
+          <h2>{{ title }}</h2>
+          <ul>
+            {% for id in ids %}
+            {{ schematic_button(id, highlights.get(id)) }}
+            {% endfor %}
+          </ul>
+        </section>
+        {% else %}
+        <p class="search-empty">Ничего не найдено.</p>
+        {% endfor %}
+      </div>
     </nav>
     <section class="viewer" aria-label="Просмотр схемы">
       <div id="viewport">

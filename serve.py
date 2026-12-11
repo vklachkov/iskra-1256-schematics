@@ -259,7 +259,7 @@ def search(query):
 MAX_QUERY_LENGTH = 160
 
 templates = Jinja2Templates(env=Environment(
-    loader=FileSystemLoader(ROOT),
+    loader=FileSystemLoader(ROOT / "web"),
     autoescape=select_autoescape(("html", "htm", "xml", "html.j2")),
 ))
 ids_by_filename = {name: key for key, name in filenames.items()}
@@ -301,8 +301,8 @@ async def public_file(request, filename):
 routes = [
     Route(url, partial(public_file, filename=filename))
     for url, filename in (
-        ("/index.css", "index.css"),
-        ("/index.js", "index.js"),
+        ("/index.css", "web/index.css"),
+        ("/index.js", "web/index.js"),
         ("/catalog.json", "metadata/catalog.json"),
     )
 ]
